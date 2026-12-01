@@ -1,0 +1,5639 @@
+{
+  "version": "LQM — LOL MATCH ANALYZER v1.1 (Motor v1.0.2)",
+  "fecha_actualizacion": "2026-11-29",
+  "parametros": {
+    "a": 1.2627244646574893,
+    "b": 0.1370560956968819,
+    "bono_azul": 22.3351344489499,
+    "umbral_ev": 0.05,
+    "umbral_prob": 0.45,
+    "umbral_mapas": 6
+  },
+  "equipos": {
+    "100 Thieves (LTA)": {
+      "team_key": "oe:team:4bd1751425ef6a9bc9d4d8e9385b4a6",
+      "nombre": "100 Thieves",
+      "region": "LTA",
+      "region_validada": true,
+      "elo": 1571.45,
+      "mapas_365": 72,
+      "ultima_fecha": "2025-10-24"
+    },
+    "1TAP Dino (LCP)": {
+      "team_key": "oe:team:7dbf0c5b083d72502c1d3e79bf5bc3e",
+      "nombre": "1TAP Dino",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1423.22,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-09-20"
+    },
+    "2 Massive [Región Pendiente]": {
+      "team_key": "oe:team:ed65817c56bef58b34d5e21bf346c78",
+      "nombre": "2 Massive",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.46,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-07-29"
+    },
+    "3BL Esports [Región Pendiente]": {
+      "team_key": "oe:team:bfd5446b1eba9098e03dfaa63a1c391",
+      "nombre": "3BL Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.81,
+      "mapas_365": 87,
+      "ultima_fecha": "2026-11-19"
+    },
+    "3v Team [Región Pendiente]": {
+      "team_key": "oe:team:fd13be2d93159c8d96eafacfaed9bbc",
+      "nombre": "3v Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.97,
+      "mapas_365": 26,
+      "ultima_fecha": "2026-09-01"
+    },
+    "4 Employed e 1 Budino [Región Pendiente]": {
+      "team_key": "LIT::4 employed e 1 budino",
+      "nombre": "4 Employed e 1 Budino",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1537.64,
+      "mapas_365": 9,
+      "ultima_fecha": "2026-02-21"
+    },
+    "4 Swines & A Bum [Región Pendiente]": {
+      "team_key": "oe:team:38c1e27a087858a6c62c3be33f9d66a",
+      "nombre": "4 Swines & A Bum",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1466.96,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-02-19"
+    },
+    "5M Esports [Región Pendiente]": {
+      "team_key": "LPLOL::5m esports",
+      "nombre": "5M Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1500.9,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-02-13"
+    },
+    "7REX [Región Pendiente]": {
+      "team_key": "oe:team:d939caa94947133c4537be5e931980c",
+      "nombre": "7REX",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.84,
+      "mapas_365": 37,
+      "ultima_fecha": "2026-08-26"
+    },
+    "9Gaming Esports [Región Pendiente]": {
+      "team_key": "oe:team:9ad63060a92de427d03de8e72760690",
+      "nombre": "9Gaming Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1448.21,
+      "mapas_365": 42,
+      "ultima_fecha": "2026-09-26"
+    },
+    "9z Globant (CBLOL)": {
+      "team_key": "oe:team:88438eabe047ccf143696ed57b23942",
+      "nombre": "9z Globant",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1566.06,
+      "mapas_365": 60,
+      "ultima_fecha": "2026-10-05"
+    },
+    "A One Man Army Prime Academy [Región Pendiente]": {
+      "team_key": "PRMP::a one man army prime academy",
+      "nombre": "A One Man Army Prime Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "A One Man Army Prime [Región Pendiente]": {
+      "team_key": "oe:team:e48971339218173510419a40bc80080",
+      "nombre": "A One Man Army Prime",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.5,
+      "mapas_365": 13,
+      "ultima_fecha": "2026-02-20"
+    },
+    "A One Man Army [Región Pendiente]": {
+      "team_key": "oe:team:8e2b0d0cd75672565eb80d7e5beaa92",
+      "nombre": "A One Man Army",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1436.39,
+      "mapas_365": 46,
+      "ultima_fecha": "2025-08-28"
+    },
+    "AKA HERO [Región Pendiente]": {
+      "team_key": "oe:team:2f576c94aad38903992aa950e957d4c",
+      "nombre": "AKA HERO",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.55,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "ALMO Players [Región Pendiente]": {
+      "team_key": "oe:team:d887f959651ea0a6cc518138d1e2d06",
+      "nombre": "ALMO Players",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1435.26,
+      "mapas_365": 49,
+      "ultima_fecha": "2026-11-13"
+    },
+    "AaB Esport [Región Pendiente]": {
+      "team_key": "oe:team:1b9ffe897d79c81c5deeca9e3c78f69",
+      "nombre": "AaB Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.13,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-09-25"
+    },
+    "Absolved [Región Pendiente]": {
+      "team_key": "oe:team:2ede2009837b8d7774a09a5dc367f92",
+      "nombre": "Absolved",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1489.13,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-08-12"
+    },
+    "Actions Per Minute [Región Pendiente]": {
+      "team_key": "oe:team:3a96025b8db516e2c44dbb3c0b31996",
+      "nombre": "Actions Per Minute",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1424.37,
+      "mapas_365": 41,
+      "ultima_fecha": "2025-07-29"
+    },
+    "Aeterna Esports [Región Pendiente]": {
+      "team_key": "oe:team:495bf19e203ebbdfbbc8cfc07d01e64",
+      "nombre": "Aeterna Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1500.09,
+      "mapas_365": 23,
+      "ultima_fecha": "2026-08-26"
+    },
+    "All for One Gaming [Región Pendiente]": {
+      "team_key": "oe:team:30fa9a41992f6d79206892a5af03a43",
+      "nombre": "All for One Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1476.15,
+      "mapas_365": 9,
+      "ultima_fecha": "2026-09-17"
+    },
+    "Alpha Impact [Región Pendiente]": {
+      "team_key": "oe:team:dc01a9df10db5b077820a68f69ba051",
+      "nombre": "Alpha Impact",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.7,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-11-21"
+    },
+    "Alpha7 Esports [Región Pendiente]": {
+      "team_key": "oe:team:64ea90e46b8491a5fca803051d42463",
+      "nombre": "Alpha7 Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1517.69,
+      "mapas_365": 38,
+      "ultima_fecha": "2025-10-08"
+    },
+    "Ancient Ones [Región Pendiente]": {
+      "team_key": "oe:team:f9990e773fe6eb39b44b36660ab88ee",
+      "nombre": "Ancient Ones",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1536.36,
+      "mapas_365": 17,
+      "ultima_fecha": "2026-09-25"
+    },
+    "Andromeda Gaming [Región Pendiente]": {
+      "team_key": "oe:team:35b8b37ab87d44db8717e12c2164e2e",
+      "nombre": "Andromeda Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.64,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-02-06"
+    },
+    "Ankora Gaming [Región Pendiente]": {
+      "team_key": "oe:team:df045d28ec9b0b40ea9eb6ab50693ac",
+      "nombre": "Ankora Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.71,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-02-13"
+    },
+    "Anonymo Esports [Región Pendiente]": {
+      "team_key": "oe:team:63ae9b77e466107d6e94d22f956a48a",
+      "nombre": "Anonymo Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1453.79,
+      "mapas_365": 46,
+      "ultima_fecha": "2026-09-02"
+    },
+    "Anubis Gaming [Región Pendiente]": {
+      "team_key": "oe:team:f2094ae60f9b1f3b6a17ad88ad75fc1",
+      "nombre": "Anubis Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 97,
+      "ultima_fecha": "2026-10-14"
+    },
+    "Anyone's Legend (LPL)": {
+      "team_key": "oe:team:ed28f87f0cfdba0a2a8f183cebae73a",
+      "nombre": "Anyone's Legend",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1655.11,
+      "mapas_365": 152,
+      "ultima_fecha": "2026-10-26"
+    },
+    "Apex Mission Impossible [Región Pendiente]": {
+      "team_key": "oe:team:fa12fb801e77d60b9fde291b93c5d3f",
+      "nombre": "Apex Mission Impossible",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1413.77,
+      "mapas_365": 37,
+      "ultima_fecha": "2026-06-18"
+    },
+    "Apex Predator [Región Pendiente]": {
+      "team_key": "oe:team:70afb41e202f4d1ca2803e34f42898c",
+      "nombre": "Apex Predator",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1535.33,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-05-09"
+    },
+    "Arctic Pandas [Región Pendiente]": {
+      "team_key": "oe:team:7a67af533c794adc567663f9512946e",
+      "nombre": "Arctic Pandas",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1517.62,
+      "mapas_365": 57,
+      "ultima_fecha": "2026-09-22"
+    },
+    "Arneb [Región Pendiente]": {
+      "team_key": "oe:team:11cfb3d7b3bb56e0f4b90b3af775701",
+      "nombre": "Arneb",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1552.54,
+      "mapas_365": 52,
+      "ultima_fecha": "2026-07-29"
+    },
+    "Aurora [Región Pendiente]": {
+      "team_key": "oe:team:9d360cb53ceabaf46a078820f7370b5",
+      "nombre": "Aurora",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1362.69,
+      "mapas_365": 42,
+      "ultima_fecha": "2025-08-28"
+    },
+    "Austrian Force willhaben [Región Pendiente]": {
+      "team_key": "oe:team:a1934e3feca7db728021f9c61a6bc27",
+      "nombre": "Austrian Force willhaben",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1461.62,
+      "mapas_365": 59,
+      "ultima_fecha": "2025-08-11"
+    },
+    "Axolotl [Región Pendiente]": {
+      "team_key": "oe:team:e7121adad88546bce0ff2cc41c2d343",
+      "nombre": "Axolotl",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1455.57,
+      "mapas_365": 56,
+      "ultima_fecha": "2026-02-21"
+    },
+    "B2U [Región Pendiente]": {
+      "team_key": "oe:team:a3de49118fc788cc18b33c6db66deb7",
+      "nombre": "B2U",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1498.05,
+      "mapas_365": 19,
+      "ultima_fecha": "2026-08-26"
+    },
+    "BAAM Esports [Región Pendiente]": {
+      "team_key": "oe:team:b1a205489742f1e0600c6489b5d15a8",
+      "nombre": "BAAM Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1527.99,
+      "mapas_365": 94,
+      "ultima_fecha": "2026-09-14"
+    },
+    "BBL Dark Passage [Región Pendiente]": {
+      "team_key": "oe:team:070a0f7f26241f1269bfa3e8f787920",
+      "nombre": "BBL Dark Passage",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1460.1,
+      "mapas_365": 50,
+      "ultima_fecha": "2025-08-30"
+    },
+    "BDL Esports [Región Pendiente]": {
+      "team_key": "TCL::bdl esports",
+      "nombre": "BDL Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.45,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-10-10"
+    },
+    "BERZLOY [Región Pendiente]": {
+      "team_key": "oe:team:3e67560e364e73283a651ea020aee10",
+      "nombre": "BERZLOY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1508.69,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-07-29"
+    },
+    "BK ROG Esports [Región Pendiente]": {
+      "team_key": "oe:team:c40f6d0d20a7a718c60342e48c144a2",
+      "nombre": "BK ROG Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1508.47,
+      "mapas_365": 89,
+      "ultima_fecha": "2026-02-19"
+    },
+    "BNK FEARX (LCK)": {
+      "team_key": "oe:team:5c2e7e9ea8dfcba0150d9a5619baecf",
+      "nombre": "BNK FEARX",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1672.5,
+      "mapas_365": 142,
+      "ultima_fecha": "2026-10-17"
+    },
+    "BNK FEARX Academy [Región Pendiente]": {
+      "team_key": "oe:team:eade4a74478f5f903aeec82cedcd13d",
+      "nombre": "BNK FEARX Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.55,
+      "mapas_365": 49,
+      "ultima_fecha": "2025-05-11"
+    },
+    "BNK FEARX Youth [Región Pendiente]": {
+      "team_key": "oe:team:20edec57649c30e1ed81e4b42634ac1",
+      "nombre": "BNK FEARX Youth",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1498.65,
+      "mapas_365": 119,
+      "ultima_fecha": "2026-08-25"
+    },
+    "BRUTE [Región Pendiente]": {
+      "team_key": "oe:team:ddb6aa775eebeffd5cc41ba5c35c6a1",
+      "nombre": "BRUTE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1405.41,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-09-13"
+    },
+    "BWE Esports [Región Pendiente]": {
+      "team_key": "oe:team:82e3504486eabe3575dc4b5ff507451",
+      "nombre": "BWE Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.55,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-02-11"
+    },
+    "Back2TheGame [Región Pendiente]": {
+      "team_key": "oe:team:544b70d08c7df83ccb74d08a677b902",
+      "nombre": "Back2TheGame",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1501.56,
+      "mapas_365": 64,
+      "ultima_fecha": "2025-08-23"
+    },
+    "Bamboo Juice [Región Pendiente]": {
+      "team_key": "oe:team:a0360aac17e130e37f2d351cd95db75",
+      "nombre": "Bamboo Juice",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1448.98,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-04-19"
+    },
+    "Barcząca Esports by Yumisu [Región Pendiente]": {
+      "team_key": "oe:team:e6481ac0b615c35cfaa03161935029b",
+      "nombre": "Barcząca Esports by Yumisu",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.74,
+      "mapas_365": 74,
+      "ultima_fecha": "2026-09-03"
+    },
+    "Barulhinhos [Región Pendiente]": {
+      "team_key": "CD::barulhinhos",
+      "nombre": "Barulhinhos",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1501.71,
+      "mapas_365": 16,
+      "ultima_fecha": "2026-06-05"
+    },
+    "Barça eSports [Región Pendiente]": {
+      "team_key": "oe:team:2d1b8a518ba70fe8352fb0fdd8aec1a",
+      "nombre": "Barça eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1568.25,
+      "mapas_365": 93,
+      "ultima_fecha": "2026-10-04"
+    },
+    "Bastu Five [Región Pendiente]": {
+      "team_key": "oe:team:aa780995928f3f687c5fa7edcf3490e",
+      "nombre": "Bastu Five",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.6,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-09-24"
+    },
+    "BeFive [Región Pendiente]": {
+      "team_key": "oe:team:548579194cfbf70ae730c1f1c24a013",
+      "nombre": "BeFive",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.21,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-03-03"
+    },
+    "Berimbados [Región Pendiente]": {
+      "team_key": "LPLOL::berimbados",
+      "nombre": "Berimbados",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-02-14"
+    },
+    "Berlin International Gaming [Región Pendiente]": {
+      "team_key": "oe:team:3de935df8f40fbb4d0e564d4a20e6cb",
+      "nombre": "Berlin International Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1638.51,
+      "mapas_365": 121,
+      "ultima_fecha": "2026-10-06"
+    },
+    "Beşiktaş Esports [Región Pendiente]": {
+      "team_key": "oe:team:4f19751f9f051533995772897da2d77",
+      "nombre": "Beşiktaş Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.77,
+      "mapas_365": 57,
+      "ultima_fecha": "2025-09-25"
+    },
+    "Bilibili Gaming (LPL)": {
+      "team_key": "oe:team:d356a144644879dabb5f34cd99c886d",
+      "nombre": "Bilibili Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1944.04,
+      "mapas_365": 201,
+      "ultima_fecha": "2026-11-14"
+    },
+    "Bilibili Gaming Junior [Región Pendiente]": {
+      "team_key": "oe:team:4dfc9a0f1a6e1f2fcd8169ad3cdc5da",
+      "nombre": "Bilibili Gaming Junior",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1506.93,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-09-24"
+    },
+    "Bitfix RG [Región Pendiente]": {
+      "team_key": "oe:team:ab6afa6802ce413d71775ae2184a02d",
+      "nombre": "Bitfix RG",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.84,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-09-26"
+    },
+    "Black Dog [Región Pendiente]": {
+      "team_key": "LJL::black dog",
+      "nombre": "Black Dog",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.99,
+      "mapas_365": 9,
+      "ultima_fecha": "2025-02-28"
+    },
+    "Black Lion [Región Pendiente]": {
+      "team_key": "oe:team:c2b781ca4585097d9119d3d2f6612be",
+      "nombre": "Black Lion",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "BloomStorm [Región Pendiente]": {
+      "team_key": "LJL::bloomstorm",
+      "nombre": "BloomStorm",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1435.25,
+      "mapas_365": 8,
+      "ultima_fecha": "2025-03-30"
+    },
+    "Blue Otter [Región Pendiente]": {
+      "team_key": "oe:team:009345cfebfe411229f8fad11210219",
+      "nombre": "Blue Otter",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1445.14,
+      "mapas_365": 65,
+      "ultima_fecha": "2026-08-14"
+    },
+    "Bohemian Guardians [Región Pendiente]": {
+      "team_key": "oe:team:ab34660aa4f67f0fd1e8f6680b4bcc4",
+      "nombre": "Bohemian Guardians",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1417.78,
+      "mapas_365": 30,
+      "ultima_fecha": "2026-09-04"
+    },
+    "Bomba Team [Región Pendiente]": {
+      "team_key": "oe:team:7e0ec25b58b2ec01b75aacd41dac2c2",
+      "nombre": "Bomba Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1567.4,
+      "mapas_365": 94,
+      "ultima_fecha": "2026-10-02"
+    },
+    "BoostGate Esports [Región Pendiente]": {
+      "team_key": "oe:team:331c852427c61f82050b618c2b442c4",
+      "nombre": "BoostGate Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1427.19,
+      "mapas_365": 38,
+      "ultima_fecha": "2026-10-11"
+    },
+    "BraVeLY [Región Pendiente]": {
+      "team_key": "LJL::bravely",
+      "nombre": "BraVeLY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1399.05,
+      "mapas_365": 38,
+      "ultima_fecha": "2025-05-18"
+    },
+    "Brod n Friends [Región Pendiente]": {
+      "team_key": "oe:team:7e406cba1b8a226c8851b874815ebbe",
+      "nombre": "Brod n Friends",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1498.58,
+      "mapas_365": 16,
+      "ultima_fecha": "2026-08-17"
+    },
+    "Bubliki [Región Pendiente]": {
+      "team_key": "oe:team:bf162bab8e051f463d8b675dba0639e",
+      "nombre": "Bubliki",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.2,
+      "mapas_365": 29,
+      "ultima_fecha": "2026-09-22"
+    },
+    "Bulldog Esports [Región Pendiente]": {
+      "team_key": "oe:team:4ccccd4b7c3dba7d799d52c4b78634d",
+      "nombre": "Bulldog Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1495.85,
+      "mapas_365": 39,
+      "ultima_fecha": "2026-09-02"
+    },
+    "Burning Core Toyama [Región Pendiente]": {
+      "team_key": "oe:team:73c73a123b43e071470729f74ef2022",
+      "nombre": "Burning Core Toyama",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1556.99,
+      "mapas_365": 41,
+      "ultima_fecha": "2025-08-14"
+    },
+    "Bushido Wildcats [Región Pendiente]": {
+      "team_key": "oe:team:105f13a20172b3dbd963c7738617873",
+      "nombre": "Bushido Wildcats",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1554.63,
+      "mapas_365": 87,
+      "ultima_fecha": "2026-10-06"
+    },
+    "CAG OSAKA [Región Pendiente]": {
+      "team_key": "oe:team:11188f0fb9bb7092948eb3bafc6fb70",
+      "nombre": "CAG OSAKA",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1463.54,
+      "mapas_365": 22,
+      "ultima_fecha": "2026-04-19"
+    },
+    "CCG Esports [Región Pendiente]": {
+      "team_key": "oe:team:048e91c09583c84485494a087471c3f",
+      "nombre": "CCG Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1507.87,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-08-15"
+    },
+    "CGN Esports [Región Pendiente]": {
+      "team_key": "oe:team:495b0c22a5bb88860c66182df70ebf2",
+      "nombre": "CGN Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1535.51,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-09-13"
+    },
+    "CITA Kaizen [Región Pendiente]": {
+      "team_key": "oe:team:13542a31d4dadc538d24058317fded8",
+      "nombre": "CITA Kaizen",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1574.77,
+      "mapas_365": 90,
+      "ultima_fecha": "2026-09-23"
+    },
+    "CNG Royal [Región Pendiente]": {
+      "team_key": "oe:team:fe39df9671c4c4f0cddf29b8c339f7c",
+      "nombre": "CNG Royal",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.39,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-09-25"
+    },
+    "CORE 128 [Región Pendiente]": {
+      "team_key": "oe:team:1ea3ba0a6fe2a84009902077124947c",
+      "nombre": "CORE 128",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1450.48,
+      "mapas_365": 11,
+      "ultima_fecha": "2025-06-14"
+    },
+    "CTBC Flying Oyster (LCP)": {
+      "team_key": "oe:team:0916b3c324c8577b0c6344f3e067f62",
+      "nombre": "CTBC Flying Oyster",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1457.48,
+      "mapas_365": 93,
+      "ultima_fecha": "2026-10-29"
+    },
+    "CTBC Flying Oyster Academy [Región Pendiente]": {
+      "team_key": "oe:team:2d2d70decb08dfb9bd23327e33e4198",
+      "nombre": "CTBC Flying Oyster Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1526.38,
+      "mapas_365": 33,
+      "ultima_fecha": "2026-09-24"
+    },
+    "Caldya Esport [Región Pendiente]": {
+      "team_key": "oe:team:91b412c563fc3316ad48e31547a3143",
+      "nombre": "Caldya Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1437.95,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-09-09"
+    },
+    "Capybara Esports [Región Pendiente]": {
+      "team_key": "LPLOL::capybara esports",
+      "nombre": "Capybara Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1490.15,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-08-20"
+    },
+    "Chiefs Esports Club (LCP)": {
+      "team_key": "oe:team:692bccdba8ec7050f5aeb916815439e",
+      "nombre": "Chiefs Esports Club",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1308.51,
+      "mapas_365": 47,
+      "ultima_fecha": "2025-10-03"
+    },
+    "Citadel Gaming [Región Pendiente]": {
+      "team_key": "oe:team:e87c7d57b92c16e76f7e040342a4bc3",
+      "nombre": "Citadel Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1475.93,
+      "mapas_365": 38,
+      "ultima_fecha": "2026-05-15"
+    },
+    "Cloud9 (LCS)": {
+      "team_key": "oe:team:fc8e90107dabb9a35c490b0d86adea0",
+      "nombre": "Cloud9",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1536.54,
+      "mapas_365": 103,
+      "ultima_fecha": "2026-10-16"
+    },
+    "Colossal Gaming [Región Pendiente]": {
+      "team_key": "oe:team:35d740411d9f9072f939b1faf33a6e2",
+      "nombre": "Colossal Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.8,
+      "mapas_365": 72,
+      "ultima_fecha": "2026-10-02"
+    },
+    "Connect Arena Esports [Región Pendiente]": {
+      "team_key": "oe:team:6881319a341416b43dbb4bdb0d09e78",
+      "nombre": "Connect Arena Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1419.54,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-07-30"
+    },
+    "Contingent Esports [Región Pendiente]": {
+      "team_key": "oe:team:065c49bcfb74d3fbda261369253b622",
+      "nombre": "Contingent Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.21,
+      "mapas_365": 34,
+      "ultima_fecha": "2026-09-04"
+    },
+    "Contrata Logo Meu Time [Región Pendiente]": {
+      "team_key": "CD::contrata logo meu time",
+      "nombre": "Contrata Logo Meu Time",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.16,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-06-20"
+    },
+    "Conviction [Región Pendiente]": {
+      "team_key": "oe:team:ed026f019f5d0091c44014578ed7a8f",
+      "nombre": "Conviction",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1521.97,
+      "mapas_365": 63,
+      "ultima_fecha": "2026-09-07"
+    },
+    "Corinthians Esports [Región Pendiente]": {
+      "team_key": "oe:team:073b31b12492884d29b3fd73a5747f4",
+      "nombre": "Corinthians Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1463.61,
+      "mapas_365": 48,
+      "ultima_fecha": "2025-08-25"
+    },
+    "Croatian Flair [Región Pendiente]": {
+      "team_key": "oe:team:9415028abedc9e368cb933f3903b4c4",
+      "nombre": "Croatian Flair",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1465.29,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-04-28"
+    },
+    "Crusaders [Región Pendiente]": {
+      "team_key": "oe:team:a97f0277badd5512c40d3f1f8e56909",
+      "nombre": "Crusaders",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.26,
+      "mapas_365": 33,
+      "ultima_fecha": "2026-06-02"
+    },
+    "Crvena zvezda Esports [Región Pendiente]": {
+      "team_key": "oe:team:f4b807048502e27f01499f06b235a9a",
+      "nombre": "Crvena zvezda Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1475.27,
+      "mapas_365": 94,
+      "ultima_fecha": "2026-02-11"
+    },
+    "Crystal Rose [Región Pendiente]": {
+      "team_key": "oe:team:80a7d231c8ee7231431423e6285e00a",
+      "nombre": "Crystal Rose",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1417.68,
+      "mapas_365": 22,
+      "ultima_fecha": "2026-08-15"
+    },
+    "Cuban Raft Raiders [Región Pendiente]": {
+      "team_key": "LPLOL::cuban raft raiders",
+      "nombre": "Cuban Raft Raiders",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.44,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-02-18"
+    },
+    "Cupid Esports (LCS)": {
+      "team_key": "oe:team:d522e8753c50018adbb82305997c211",
+      "nombre": "Cupid Esports",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1546.16,
+      "mapas_365": 39,
+      "ultima_fecha": "2026-10-10"
+    },
+    "Cusprills [Región Pendiente]": {
+      "team_key": "CD::cusprills",
+      "nombre": "Cusprills",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1530.91,
+      "mapas_365": 11,
+      "ultima_fecha": "2025-09-19"
+    },
+    "Cães de Água [Región Pendiente]": {
+      "team_key": "LPLOL::cães de água",
+      "nombre": "Cães de Água",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.83,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-02-26"
+    },
+    "DCT eSports [Región Pendiente]": {
+      "team_key": "LRN::dct esports",
+      "nombre": "DCT eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.89,
+      "mapas_365": 9,
+      "ultima_fecha": "2025-06-12"
+    },
+    "DECOY 21 [Región Pendiente]": {
+      "team_key": "LIT::decoy 21",
+      "nombre": "DECOY 21",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1520.35,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-05-21"
+    },
+    "DIA Ozarox Esports [Región Pendiente]": {
+      "team_key": "oe:team:f8c95dc191907f925c779ae17b9e9d4",
+      "nombre": "DIA Ozarox Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.04,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-08-27"
+    },
+    "DKB XPERION NXT [Región Pendiente]": {
+      "team_key": "oe:team:e11d88a3cdcd9d6fbb73a26b0f8a300",
+      "nombre": "DKB XPERION NXT",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.73,
+      "mapas_365": 15,
+      "ultima_fecha": "2025-09-09"
+    },
+    "DMG Esports [Región Pendiente]": {
+      "team_key": "oe:team:147e28c0910250269fbc430f9f42010",
+      "nombre": "DMG Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1501.43,
+      "mapas_365": 45,
+      "ultima_fecha": "2026-09-02"
+    },
+    "DN SOOPers (LCK)": {
+      "team_key": "oe:team:b3c72a20aa56f5d28022ac04a7dc294",
+      "nombre": "DN SOOPers",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1523.78,
+      "mapas_365": 101,
+      "ultima_fecha": "2026-08-22"
+    },
+    "DN SOOPers Academy [Región Pendiente]": {
+      "team_key": "oe:team:00ae39840233a9dc8db235166c32ba7",
+      "nombre": "DN SOOPers Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1574.06,
+      "mapas_365": 141,
+      "ultima_fecha": "2026-10-31"
+    },
+    "DN SOOPers Challengers [Región Pendiente]": {
+      "team_key": "oe:team:f78d56f289804906a627706f330ee06",
+      "nombre": "DN SOOPers Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1540.73,
+      "mapas_365": 120,
+      "ultima_fecha": "2026-09-30"
+    },
+    "DOCISK [Región Pendiente]": {
+      "team_key": "oe:team:39542800e26e148906d1b2ec4cebc75",
+      "nombre": "DOCISK",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.29,
+      "mapas_365": 41,
+      "ultima_fecha": "2026-09-04"
+    },
+    "Dark Passage [Región Pendiente]": {
+      "team_key": "oe:team:a42600a99997fca0d35f2821662b997",
+      "nombre": "Dark Passage",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.35,
+      "mapas_365": 47,
+      "ultima_fecha": "2026-09-01"
+    },
+    "Dark Roses [Región Pendiente]": {
+      "team_key": "CD::dark roses",
+      "nombre": "Dark Roses",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.87,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-02-05"
+    },
+    "DarkZero Dragonsteel [Región Pendiente]": {
+      "team_key": "oe:team:34d6d3e3a9181eaf86aa2c8ed613e93",
+      "nombre": "DarkZero Dragonsteel",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1552.64,
+      "mapas_365": 52,
+      "ultima_fecha": "2025-08-28"
+    },
+    "Deacoy [Región Pendiente]": {
+      "team_key": "oe:team:7570144845b6016b78fbcb4eb5c9b31",
+      "nombre": "Deacoy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.79,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-02-11"
+    },
+    "DeathMark E-Sports [Región Pendiente]": {
+      "team_key": "oe:team:b470f55106006bfa391ec1beeecf214",
+      "nombre": "DeathMark E-Sports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.43,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-06-20"
+    },
+    "Deep Cross Gaming (LCP)": {
+      "team_key": "oe:team:7e56e9367c023df96cc8257ff4e16c0",
+      "nombre": "Deep Cross Gaming",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1409.69,
+      "mapas_365": 134,
+      "ultima_fecha": "2026-08-13"
+    },
+    "Deer Gaming [Región Pendiente]": {
+      "team_key": "oe:team:a8bceda2a1b90c65a5e07513244ee6e",
+      "nombre": "Deer Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1526.4,
+      "mapas_365": 40,
+      "ultima_fecha": "2026-09-09"
+    },
+    "Definitely not washed up [Región Pendiente]": {
+      "team_key": "oe:team:df6143765c486880e9881770cd1237f",
+      "nombre": "Definitely not washed up",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1495.6,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-20"
+    },
+    "Delta Syndicate [Región Pendiente]": {
+      "team_key": "oe:team:d7b1c568f7a023c10d7ad7778b48cc7",
+      "nombre": "Delta Syndicate",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.04,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-02-15"
+    },
+    "Deltan Gaming [Región Pendiente]": {
+      "team_key": "LJL::deltan gaming",
+      "nombre": "Deltan Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1564.3,
+      "mapas_365": 36,
+      "ultima_fecha": "2025-06-05"
+    },
+    "DetonatioN FocusMe (LCP)": {
+      "team_key": "oe:team:e435aa3ecb82a89e60544f5f5857a81",
+      "nombre": "DetonatioN FocusMe",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1300.03,
+      "mapas_365": 50,
+      "ultima_fecha": "2026-11-13"
+    },
+    "DetonatioN FocusMe Academy [Región Pendiente]": {
+      "team_key": "oe:team:845f7165c7cdaad9d2a2d764375d0df",
+      "nombre": "DetonatioN FocusMe Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1457.14,
+      "mapas_365": 39,
+      "ultima_fecha": "2026-06-03"
+    },
+    "Dignitas (LCS)": {
+      "team_key": "oe:team:0dbb780176ecad18f17292d1f5653af",
+      "nombre": "Dignitas",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1331.71,
+      "mapas_365": 43,
+      "ultima_fecha": "2026-09-05"
+    },
+    "Disguised (LCS)": {
+      "team_key": "oe:team:289284911fb6f41c0ccaecc3a0c2891",
+      "nombre": "Disguised",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1531.36,
+      "mapas_365": 65,
+      "ultima_fecha": "2026-10-13"
+    },
+    "Disruptors [Región Pendiente]": {
+      "team_key": "oe:team:6effa204eae4b87a77d3051d503bfef",
+      "nombre": "Disruptors",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.89,
+      "mapas_365": 21,
+      "ultima_fecha": "2026-08-20"
+    },
+    "Diver (Portuguese Team) [Región Pendiente]": {
+      "team_key": "LPLOL::diver (portuguese team)",
+      "nombre": "Diver (Portuguese Team)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.95,
+      "mapas_365": 6,
+      "ultima_fecha": "2025-08-31"
+    },
+    "Divernex [Región Pendiente]": {
+      "team_key": "oe:team:0a7053bdd5648d8ffb85d0847224110",
+      "nombre": "Divernex",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1489.26,
+      "mapas_365": 19,
+      "ultima_fecha": "2026-02-06"
+    },
+    "Diversion Gaming [Región Pendiente]": {
+      "team_key": "oe:team:8065dbb2f6c7eb09df70a55bea52136",
+      "nombre": "Diversion Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.38,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-02-05"
+    },
+    "Docta Esports [Región Pendiente]": {
+      "team_key": "oe:team:e042448fa2e87d702197ca10c2f98aa",
+      "nombre": "Docta Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.74,
+      "mapas_365": 21,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Dominion Goblins [Región Pendiente]": {
+      "team_key": "oe:team:45968016f0a9d92ab68356fe1e800dd",
+      "nombre": "Dominion Goblins",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1490.24,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-09-10"
+    },
+    "Dopamina E-Sport [Región Pendiente]": {
+      "team_key": "oe:team:8694d6c9241ddbc59c68782eb133fc1",
+      "nombre": "Dopamina E-Sport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1509.18,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-05-13"
+    },
+    "Dorado Gaming [Región Pendiente]": {
+      "team_key": "oe:team:37bd385fc057edaaa06e0aa102f6d74",
+      "nombre": "Dorado Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1464.07,
+      "mapas_365": 42,
+      "ultima_fecha": "2026-08-26"
+    },
+    "Dplus Kia (LCK)": {
+      "team_key": "oe:team:ef69efa6acebe94107f0cf1ba716806",
+      "nombre": "Dplus Kia",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1733.55,
+      "mapas_365": 152,
+      "ultima_fecha": "2026-11-06"
+    },
+    "Dplus Kia Academy [Región Pendiente]": {
+      "team_key": "oe:team:503cf7645c53c8f084b5cbdec6744a7",
+      "nombre": "Dplus Kia Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 154,
+      "ultima_fecha": "2026-11-08"
+    },
+    "Dplus Kia Challengers [Región Pendiente]": {
+      "team_key": "oe:team:64f78960f955a6b659025e38b4f0a18",
+      "nombre": "Dplus Kia Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1576.51,
+      "mapas_365": 97,
+      "ultima_fecha": "2026-09-27"
+    },
+    "Dragons Esports [Región Pendiente]": {
+      "team_key": "oe:team:7f7029733ab4c308a8207fb80714b5f",
+      "nombre": "Dragons Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1545.78,
+      "mapas_365": 94,
+      "ultima_fecha": "2026-05-13"
+    },
+    "Dream Esports [Región Pendiente]": {
+      "team_key": "oe:team:c1251b4b5ed379516bc6f58808924d7",
+      "nombre": "Dream Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.15,
+      "mapas_365": 13,
+      "ultima_fecha": "2026-09-03"
+    },
+    "Dream Makers [Región Pendiente]": {
+      "team_key": "oe:team:f33930460c641ba8c7ffe11342c08ef",
+      "nombre": "Dream Makers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.25,
+      "mapas_365": 11,
+      "ultima_fecha": "2025-05-06"
+    },
+    "Dream in 24 [Región Pendiente]": {
+      "team_key": "LJL::dream in 24",
+      "nombre": "Dream in 24",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1594.26,
+      "mapas_365": 39,
+      "ultima_fecha": "2025-06-05"
+    },
+    "Dung Dynasty [Región Pendiente]": {
+      "team_key": "oe:team:a5db7fc71cdcb604a98e6ae9c505b0d",
+      "nombre": "Dung Dynasty",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1521.84,
+      "mapas_365": 23,
+      "ultima_fecha": "2025-04-15"
+    },
+    "Dynamo Eclot Talents [Región Pendiente]": {
+      "team_key": "oe:team:ef2dd1b1ee2468704103b42eb8af1ac",
+      "nombre": "Dynamo Eclot Talents",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1487.98,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-02-21"
+    },
+    "Dynamo Eclot [Región Pendiente]": {
+      "team_key": "oe:team:e3f89acb10ecd65327fa954ff2ec047",
+      "nombre": "Dynamo Eclot",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1467.97,
+      "mapas_365": 30,
+      "ultima_fecha": "2025-05-16"
+    },
+    "Dynasty [Región Pendiente]": {
+      "team_key": "oe:team:5c1d767e4c02111f0def3b6691b4851",
+      "nombre": "Dynasty",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1469.34,
+      "mapas_365": 52,
+      "ultima_fecha": "2026-08-28"
+    },
+    "E WIE EINFACH E-SPORTS [Región Pendiente]": {
+      "team_key": "oe:team:26ff1a9f7fb8e976fbdcc5d2a8ac397",
+      "nombre": "E WIE EINFACH E-SPORTS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1541.73,
+      "mapas_365": 76,
+      "ultima_fecha": "2026-08-13"
+    },
+    "EDG Youth Team [Región Pendiente]": {
+      "team_key": "oe:team:6a04b6d8daa2cb0c623e81db686de40",
+      "nombre": "EDG Youth Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1522.98,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-09-24"
+    },
+    "EDward Gaming (LPL)": {
+      "team_key": "oe:team:056c3140a119e44a03d462e2c832f27",
+      "nombre": "EDward Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1514.94,
+      "mapas_365": 101,
+      "ultima_fecha": "2026-08-28"
+    },
+    "EKO Esports [Región Pendiente]": {
+      "team_key": "oe:team:d455b12f2d0ae8596211073fb17c14d",
+      "nombre": "EKO Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1446.55,
+      "mapas_365": 34,
+      "ultima_fecha": "2026-08-27"
+    },
+    "EKSI EPTA [Región Pendiente]": {
+      "team_key": "HLL::eksi epta",
+      "nombre": "EKSI EPTA",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.67,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-19"
+    },
+    "EXILE esports [Región Pendiente]": {
+      "team_key": "oe:team:dba2e551039e079ceae513ba7386109",
+      "nombre": "EXILE esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1457.52,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-09-14"
+    },
+    "EXSAD Gaming [Región Pendiente]": {
+      "team_key": "LPLOL::exsad gaming",
+      "nombre": "EXSAD Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1476.64,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-08-06"
+    },
+    "Ei Nerd Esports [Región Pendiente]": {
+      "team_key": "oe:team:e0c3a8d31bbf9f24227cfcfdf0bfd15",
+      "nombre": "Ei Nerd Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.88,
+      "mapas_365": 27,
+      "ultima_fecha": "2026-09-01"
+    },
+    "Eintracht Frankfurt [Región Pendiente]": {
+      "team_key": "oe:team:48199c3e87ac9d14cdf50169f8eaabc",
+      "nombre": "Eintracht Frankfurt",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1434.81,
+      "mapas_365": 54,
+      "ultima_fecha": "2026-09-17"
+    },
+    "Eintracht Spandau [Región Pendiente]": {
+      "team_key": "oe:team:980ab072663574c2e4fca71f275d302",
+      "nombre": "Eintracht Spandau",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1566.97,
+      "mapas_365": 96,
+      "ultima_fecha": "2026-08-26"
+    },
+    "Elegance [Región Pendiente]": {
+      "team_key": "LPLOL::elegance",
+      "nombre": "Elegance",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.15,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-02-26"
+    },
+    "Embrace Whatever Happens [Región Pendiente]": {
+      "team_key": "oe:team:f27c942a1fc7b8bdc51aa9479b5aa7a",
+      "nombre": "Embrace Whatever Happens",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1495.14,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-08-17"
+    },
+    "Entropiq [Región Pendiente]": {
+      "team_key": "oe:team:06554c70cfe8a6be14b004b3c18abe6",
+      "nombre": "Entropiq",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1545.82,
+      "mapas_365": 84,
+      "ultima_fecha": "2025-10-07"
+    },
+    "Epic Avalanche [Región Pendiente]": {
+      "team_key": "oe:team:4357a4653fdbc55e280d270149527c8",
+      "nombre": "Epic Avalanche",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1464.22,
+      "mapas_365": 13,
+      "ultima_fecha": "2026-08-12"
+    },
+    "Epitomy Crash [Región Pendiente]": {
+      "team_key": "LIT::epitomy crash",
+      "nombre": "Epitomy Crash",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-02-01"
+    },
+    "Epitomy Esports [Región Pendiente]": {
+      "team_key": "LIT::epitomy esports",
+      "nombre": "Epitomy Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1507.24,
+      "mapas_365": 25,
+      "ultima_fecha": "2026-09-13"
+    },
+    "Epitomy Masters [Región Pendiente]": {
+      "team_key": "LIT::epitomy masters",
+      "nombre": "Epitomy Masters",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.76,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-02-14"
+    },
+    "Epitomy Warriors [Región Pendiente]": {
+      "team_key": "LIT::epitomy warriors",
+      "nombre": "Epitomy Warriors",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-15"
+    },
+    "Equinox Core [Región Pendiente]": {
+      "team_key": "oe:team:3c0875a40b9966970b818d24ce4dcf1",
+      "nombre": "Equinox Core",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.39,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-05-26"
+    },
+    "Esprit Shōnen [Región Pendiente]": {
+      "team_key": "oe:team:df682d5adfed257780a68a85004ed27",
+      "nombre": "Esprit Shōnen",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1434.55,
+      "mapas_365": 36,
+      "ultima_fecha": "2026-09-16"
+    },
+    "Estral Esports (CBLOL)": {
+      "team_key": "oe:team:1c81857b6ce6a3c1cd9220fd97e077f",
+      "nombre": "Estral Esports",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1580.0,
+      "mapas_365": 63,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Eternal Fire [Región Pendiente]": {
+      "team_key": "oe:team:33ef9e523e6474ddd4833d4ad1bc8d7",
+      "nombre": "Eternal Fire",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.36,
+      "mapas_365": 35,
+      "ultima_fecha": "2025-05-09"
+    },
+    "Ethereal Enigmas [Región Pendiente]": {
+      "team_key": "oe:team:316e1fa1536df09f54d4b2885a11855",
+      "nombre": "Ethereal Enigmas",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1487.58,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-02-06"
+    },
+    "Eunpyeong Meditech High School [Región Pendiente]": {
+      "team_key": "LAS::eunpyeong meditech high school",
+      "nombre": "Eunpyeong Meditech High School",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1307.05,
+      "mapas_365": 57,
+      "ultima_fecha": "2026-10-25"
+    },
+    "Evil genius [Región Pendiente]": {
+      "team_key": "oe:team:7a65b3713141bd998414190ac4c00bc",
+      "nombre": "Evil genius",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.09,
+      "mapas_365": 5,
+      "ultima_fecha": "2025-05-10"
+    },
+    "Evolve eSports [Región Pendiente]": {
+      "team_key": "LPLOL::evolve esports",
+      "nombre": "Evolve eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.35,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-08-22"
+    },
+    "FENNEL (LCP)": {
+      "team_key": "oe:team:d418f5db39c1766ac692224837b3c24",
+      "nombre": "FENNEL",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1525.39,
+      "mapas_365": 56,
+      "ultima_fecha": "2026-11-10"
+    },
+    "FN Esports [Región Pendiente]": {
+      "team_key": "oe:team:402e5fe9cbc5ebb9548e90fa7ffbf87",
+      "nombre": "FN Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1567.89,
+      "mapas_365": 85,
+      "ultima_fecha": "2026-06-08"
+    },
+    "FRK [Región Pendiente]": {
+      "team_key": "DCup::frk",
+      "nombre": "FRK",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.61,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-12-17"
+    },
+    "FURIA (CBLOL)": {
+      "team_key": "oe:team:87e3e1e75839f75a10bbc66e894d806",
+      "nombre": "FURIA",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1477.52,
+      "mapas_365": 109,
+      "ultima_fecha": "2026-10-17"
+    },
+    "FUSE [Región Pendiente]": {
+      "team_key": "ROL::fuse",
+      "nombre": "FUSE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.15,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-10-08"
+    },
+    "FUSION (Latin American Team) [Región Pendiente]": {
+      "team_key": "LRN::fusion (latin american team)",
+      "nombre": "FUSION (Latin American Team)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1513.6,
+      "mapas_365": 5,
+      "ultima_fecha": "2025-06-12"
+    },
+    "Falke Esports [Región Pendiente]": {
+      "team_key": "oe:team:50074114f4e5791ba2bda471c1baa3c",
+      "nombre": "Falke Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1406.77,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-09-25"
+    },
+    "Fantastic Esports [Región Pendiente]": {
+      "team_key": "oe:team:43f25072c76f508a376e1fb312a2da9",
+      "nombre": "Fantastic Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1502.31,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-02-27"
+    },
+    "Farenvehn [Región Pendiente]": {
+      "team_key": "oe:team:7e7a493811702587ac939452a0333c3",
+      "nombre": "Farenvehn",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1553.93,
+      "mapas_365": 53,
+      "ultima_fecha": "2025-10-04"
+    },
+    "Fast8 [Región Pendiente]": {
+      "team_key": "oe:team:390730735824ec635b22c708a522a9d",
+      "nombre": "Fast8",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.41,
+      "mapas_365": 29,
+      "ultima_fecha": "2026-04-19"
+    },
+    "FlameHard [Región Pendiente]": {
+      "team_key": "oe:team:0777dce04475528bdf4062724306b06",
+      "nombre": "FlameHard",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1585.58,
+      "mapas_365": 49,
+      "ultima_fecha": "2025-09-24"
+    },
+    "Flamengo MDL [Región Pendiente]": {
+      "team_key": "oe:team:50b9075ca20fb326456aded56aa7937",
+      "nombre": "Flamengo MDL",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1528.54,
+      "mapas_365": 72,
+      "ultima_fecha": "2025-10-05"
+    },
+    "Fluxo W7M (CBLOL)": {
+      "team_key": "oe:team:45c362a0cfc4b81f597b5ab89250df5",
+      "nombre": "Fluxo W7M",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1344.59,
+      "mapas_365": 59,
+      "ultima_fecha": "2026-08-29"
+    },
+    "FlyQuest (LCS)": {
+      "team_key": "oe:team:2e66da41dc460dd378e3bcc57042d31",
+      "nombre": "FlyQuest",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1518.12,
+      "mapas_365": 103,
+      "ultima_fecha": "2026-10-13"
+    },
+    "Fnatic (LEC)": {
+      "team_key": "oe:team:78f183fa5a7d8ecb22b9ad272c3abd7",
+      "nombre": "Fnatic",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1479.02,
+      "mapas_365": 85,
+      "ultima_fecha": "2026-08-30"
+    },
+    "Fog Esports [Región Pendiente]": {
+      "team_key": "oe:team:86b46a299f5fb0b6af80a07785b2090",
+      "nombre": "Fog Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.88,
+      "mapas_365": 56,
+      "ultima_fecha": "2025-06-09"
+    },
+    "Footprint Gaming [Región Pendiente]": {
+      "team_key": "oe:team:30df0dfdb026bb1ba035c39546b1763",
+      "nombre": "Footprint Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.69,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "For The Win Esports [Región Pendiente]": {
+      "team_key": "oe:team:ecaf2adae2ff7f9511c9f662f18ffe7",
+      "nombre": "For The Win Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.12,
+      "mapas_365": 23,
+      "ultima_fecha": "2025-06-05"
+    },
+    "Forsaken [Región Pendiente]": {
+      "team_key": "oe:team:9e12a15ab90a0a26c7e4e5308d3924c",
+      "nombre": "Forsaken",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1522.12,
+      "mapas_365": 90,
+      "ultima_fecha": "2026-09-29"
+    },
+    "Fortress Esports [Región Pendiente]": {
+      "team_key": "oe:team:65e4a14c47136e01eaf51e17c56d34f",
+      "nombre": "Fortress Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.01,
+      "mapas_365": 12,
+      "ultima_fecha": "2026-07-15"
+    },
+    "Fox Gaming [Región Pendiente]": {
+      "team_key": "oe:team:04b0bb961538735de30f92ad6e7cc60",
+      "nombre": "Fox Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.57,
+      "mapas_365": 50,
+      "ultima_fecha": "2025-07-25"
+    },
+    "Fractious eSports [Región Pendiente]": {
+      "team_key": "oe:team:7937668325b3c4ee54f8e52256479bb",
+      "nombre": "Fractious eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1460.99,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-04-10"
+    },
+    "Francesinhas [Región Pendiente]": {
+      "team_key": "LPLOL::francesinhas",
+      "nombre": "Francesinhas",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.62,
+      "mapas_365": 20,
+      "ultima_fecha": "2026-09-02"
+    },
+    "Frank Esports (LCP)": {
+      "team_key": "oe:team:957a0b20bb6ce6491d39eb82e5fcb17",
+      "nombre": "Frank Esports",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1498.34,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-11-11"
+    },
+    "French Flair [Región Pendiente]": {
+      "team_key": "oe:team:3898fd39b2d31e0d0c2449e5b8eefba",
+      "nombre": "French Flair",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1604.7,
+      "mapas_365": 37,
+      "ultima_fecha": "2026-04-07"
+    },
+    "Frites Esports Club [Región Pendiente]": {
+      "team_key": "oe:team:212dd2998c5f8775a2a8c77be62c049",
+      "nombre": "Frites Esports Club",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 85,
+      "ultima_fecha": "2026-10-06"
+    },
+    "Fuego (LCS)": {
+      "team_key": "oe:team:0f0f407ca567fc73cc83d541ef45731",
+      "nombre": "Fuego",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1556.15,
+      "mapas_365": 64,
+      "ultima_fecha": "2026-10-10"
+    },
+    "Fukuoka SoftBank HAWKS gaming (LCP)": {
+      "team_key": "oe:team:d8ca3fc1f0827ec76369af7b70d43e3",
+      "nombre": "Fukuoka SoftBank HAWKS gaming",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1342.74,
+      "mapas_365": 80,
+      "ultima_fecha": "2026-08-06"
+    },
+    "FunPlus Phoenix (LPL)": {
+      "team_key": "oe:team:33d17f3717f58e12a3da80b377221fb",
+      "nombre": "FunPlus Phoenix",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1505.15,
+      "mapas_365": 110,
+      "ultima_fecha": "2025-08-30"
+    },
+    "G2 Esports (LEC)": {
+      "team_key": "oe:team:7d6673d3a9d00363c6bebc1a630da6e",
+      "nombre": "G2 Esports",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1660.0,
+      "mapas_365": 135,
+      "ultima_fecha": "2026-10-31"
+    },
+    "G2 Hel [Región Pendiente]": {
+      "team_key": "oe:team:56c54396683c5dac155193fba1da7a5",
+      "nombre": "G2 Hel",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.53,
+      "mapas_365": 29,
+      "ultima_fecha": "2025-06-16"
+    },
+    "G2 NORD [Región Pendiente]": {
+      "team_key": "oe:team:1f1ed22b8cadc3bd717b2fbf0b63e62",
+      "nombre": "G2 NORD",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 116,
+      "ultima_fecha": "2026-10-10"
+    },
+    "G3V E-sports [Región Pendiente]": {
+      "team_key": "oe:team:cc8042c0abb3ae4594c102aef13bfe3",
+      "nombre": "G3V E-sports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.43,
+      "mapas_365": 29,
+      "ultima_fecha": "2026-06-09"
+    },
+    "GAM Esports (LCP)": {
+      "team_key": "oe:team:9cae7677cd0dbcc1cd86653870b73c2",
+      "nombre": "GAM Esports",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1426.24,
+      "mapas_365": 102,
+      "ultima_fecha": "2026-10-07"
+    },
+    "GD Esports [Región Pendiente]": {
+      "team_key": "LPLOL::gd esports",
+      "nombre": "GD Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.42,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-08-19"
+    },
+    "GIANTX iTero [Región Pendiente]": {
+      "team_key": "oe:team:4349ed857362135b73b20e8b27c4114",
+      "nombre": "GIANTX iTero",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.99,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-08-13"
+    },
+    "GLORE [Región Pendiente]": {
+      "team_key": "oe:team:5e86e312935ad545ee215e67adcee9c",
+      "nombre": "GLORE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1395.14,
+      "mapas_365": 28,
+      "ultima_fecha": "2026-05-20"
+    },
+    "GMBLERS Esports [Región Pendiente]": {
+      "team_key": "oe:team:eb2f7366b23f654102ef78cfbd9ab56",
+      "nombre": "GMBLERS Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.82,
+      "mapas_365": 76,
+      "ultima_fecha": "2026-09-09"
+    },
+    "GOAL [Región Pendiente]": {
+      "team_key": "oe:team:007a3c4175ca4f86d9dc49e4f2e9cf8",
+      "nombre": "GOAL",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1544.61,
+      "mapas_365": 59,
+      "ultima_fecha": "2026-06-09"
+    },
+    "GTZ Esports [Región Pendiente]": {
+      "team_key": "oe:team:3659b5cb3434354530c31ce71461fc1",
+      "nombre": "GTZ Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.0,
+      "mapas_365": 17,
+      "ultima_fecha": "2026-05-22"
+    },
+    "Galions Sharks [Región Pendiente]": {
+      "team_key": "oe:team:70930cb6eb35f5c8f86248c4ea2a454",
+      "nombre": "Galions Sharks",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1521.14,
+      "mapas_365": 31,
+      "ultima_fecha": "2026-09-05"
+    },
+    "Galions [Región Pendiente]": {
+      "team_key": "oe:team:e0143514c5de64f62eb418004ca2751",
+      "nombre": "Galions",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 139,
+      "ultima_fecha": "2026-10-22"
+    },
+    "GameWard [Región Pendiente]": {
+      "team_key": "oe:team:312ee76ca74cbb5cb984d8b71ef4847",
+      "nombre": "GameWard",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1416.52,
+      "mapas_365": 41,
+      "ultima_fecha": "2025-08-29"
+    },
+    "Gamespace Mediterranean College Esports [Región Pendiente]": {
+      "team_key": "oe:team:4410ecf1b88f1316b6e6c110120c896",
+      "nombre": "Gamespace Mediterranean College Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.42,
+      "mapas_365": 74,
+      "ultima_fecha": "2026-11-28"
+    },
+    "Gaming Barcelona [Región Pendiente]": {
+      "team_key": "oe:team:d4f8ab0e0740665be5966a24747df61",
+      "nombre": "Gaming Barcelona",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1430.68,
+      "mapas_365": 15,
+      "ultima_fecha": "2025-06-26"
+    },
+    "Geekay Esports [Región Pendiente]": {
+      "team_key": "oe:team:1ff3f5c94edd806e1fed4105fc48995",
+      "nombre": "Geekay Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 91,
+      "ultima_fecha": "2025-10-16"
+    },
+    "Gen.G (LCK)": {
+      "team_key": "oe:team:50f58982d91a36557ec8aec52ab014f",
+      "nombre": "Gen.G",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1905.79,
+      "mapas_365": 130,
+      "ultima_fecha": "2026-11-14"
+    },
+    "Gen.G Global Academy [Región Pendiente]": {
+      "team_key": "oe:team:4c9dd0212552afe76315b616b7891f5",
+      "nombre": "Gen.G Global Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1364.67,
+      "mapas_365": 94,
+      "ultima_fecha": "2026-08-21"
+    },
+    "Gen.G Scholars [Región Pendiente]": {
+      "team_key": "oe:team:86318836d208e1ac7c6cc6ae0d4afbe",
+      "nombre": "Gen.G Scholars",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1420.06,
+      "mapas_365": 133,
+      "ultima_fecha": "2026-10-25"
+    },
+    "GenZ Gaming [Región Pendiente]": {
+      "team_key": "oe:team:2ad193e149f9f0f9252490fa3f62a65",
+      "nombre": "GenZ Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1456.39,
+      "mapas_365": 12,
+      "ultima_fecha": "2025-06-04"
+    },
+    "Gentle Mates [Región Pendiente]": {
+      "team_key": "oe:team:d2c27cb51cedbbac1752f1ec81addc4",
+      "nombre": "Gentle Mates",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1575.64,
+      "mapas_365": 94,
+      "ultima_fecha": "2025-10-12"
+    },
+    "Geração Estrutura [Región Pendiente]": {
+      "team_key": "oe:team:e57714ba6424bd674f7aaa8d2f67695",
+      "nombre": "Geração Estrutura",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.36,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-02-04"
+    },
+    "GiantX (LEC)": {
+      "team_key": "oe:team:6cd05f0ac20bfb965a59dc8bcc4f184",
+      "nombre": "GiantX",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1534.36,
+      "mapas_365": 89,
+      "ultima_fecha": "2026-09-11"
+    },
+    "Gity Meavedronu [Región Pendiente]": {
+      "team_key": "oe:team:fa3baa5e705dd1689b792f9cd968dc6",
+      "nombre": "Gity Meavedronu",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.26,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-01-29"
+    },
+    "GnG Amazigh [Región Pendiente]": {
+      "team_key": "oe:team:c9d247506c051256fff4babbcfcab82",
+      "nombre": "GnG Amazigh",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1433.82,
+      "mapas_365": 96,
+      "ultima_fecha": "2026-08-26"
+    },
+    "Golden Lions (CBLOL)": {
+      "team_key": "oe:team:dbea9378f0ff4aec096cd27745d47da",
+      "nombre": "Golden Lions",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1529.4,
+      "mapas_365": 57,
+      "ultima_fecha": "2026-09-28"
+    },
+    "Green Dolphin Gaming [Región Pendiente]": {
+      "team_key": "oe:team:2bcca6d95dbad6ed6d3e7479522e19d",
+      "nombre": "Green Dolphin Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.83,
+      "mapas_365": 20,
+      "ultima_fecha": "2025-06-05"
+    },
+    "Ground Zero Academy [Región Pendiente]": {
+      "team_key": "oe:team:78c4458ac35b1e1ad324b714d0cc02b",
+      "nombre": "Ground Zero Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.06,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-08-10"
+    },
+    "Ground Zero Gaming (LCP)": {
+      "team_key": "oe:team:788115a84f68bc65fa6d3a4e0f67a3e",
+      "nombre": "Ground Zero Gaming",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1404.43,
+      "mapas_365": 68,
+      "ultima_fecha": "2026-11-11"
+    },
+    "Grow uP eSports [Región Pendiente]": {
+      "team_key": "oe:team:622a2f5dc9620cda6c9155119741546",
+      "nombre": "Grow uP eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1490.73,
+      "mapas_365": 9,
+      "ultima_fecha": "2025-09-02"
+    },
+    "Guasones [Región Pendiente]": {
+      "team_key": "oe:team:91c35185025768de7d8aa448933f56c",
+      "nombre": "Guasones",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.13,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-09-12"
+    },
+    "Guinea Pink [Región Pendiente]": {
+      "team_key": "oe:team:a599bf4fe20c6be57044f7319b04e3d",
+      "nombre": "Guinea Pink",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.19,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-09-24"
+    },
+    "Gwenchana [Región Pendiente]": {
+      "team_key": "CD::gwenchana",
+      "nombre": "Gwenchana",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.01,
+      "mapas_365": 9,
+      "ultima_fecha": "2025-02-06"
+    },
+    "HANGMEN [Región Pendiente]": {
+      "team_key": "LIT::hangmen",
+      "nombre": "HANGMEN",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.07,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-09-07"
+    },
+    "HANJIN BRION (LCK)": {
+      "team_key": "oe:team:b77b3f6068e20a2b3edc0ecd3dc70d4",
+      "nombre": "HANJIN BRION",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1588.86,
+      "mapas_365": 110,
+      "ultima_fecha": "2026-10-15"
+    },
+    "HANJIN BRION Academy [Región Pendiente]": {
+      "team_key": "oe:team:cea8093762c0842e5bb4a1c2a4f7d66",
+      "nombre": "HANJIN BRION Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1513.73,
+      "mapas_365": 129,
+      "ultima_fecha": "2026-11-08"
+    },
+    "HANJIN BRION Challengers [Región Pendiente]": {
+      "team_key": "oe:team:fa3d687a87bcae80362f784a7da571d",
+      "nombre": "HANJIN BRION Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1438.75,
+      "mapas_365": 85,
+      "ultima_fecha": "2026-08-20"
+    },
+    "HELL PIGS [Región Pendiente]": {
+      "team_key": "oe:team:a31fdd71fc715fc1ee4a50fe19e828e",
+      "nombre": "HELL PIGS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1378.31,
+      "mapas_365": 53,
+      "ultima_fecha": "2025-08-18"
+    },
+    "HEMLOCK Titans [Región Pendiente]": {
+      "team_key": "LIT::hemlock titans",
+      "nombre": "HEMLOCK Titans",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1498.88,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-08-30"
+    },
+    "HMBLE [Región Pendiente]": {
+      "team_key": "oe:team:ede699f8c483a571a32fc493ce8c41e",
+      "nombre": "HMBLE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1633.55,
+      "mapas_365": 66,
+      "ultima_fecha": "2026-09-30"
+    },
+    "HST [Región Pendiente]": {
+      "team_key": "VCS::hst",
+      "nombre": "HST",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.01,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-05-09"
+    },
+    "HUTECH CHICKEN [Región Pendiente]": {
+      "team_key": "oe:team:4b18f21ecb033ffc21880a9c6c7fef6",
+      "nombre": "HUTECH CHICKEN",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.01,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-05-09"
+    },
+    "Hands [Región Pendiente]": {
+      "team_key": "LJL::hands",
+      "nombre": "Hands",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1402.3,
+      "mapas_365": 25,
+      "ultima_fecha": "2025-05-18"
+    },
+    "Hannover Esports e.V. [Región Pendiente]": {
+      "team_key": "oe:team:3d8dcae3572cc9800226106a04d8ae3",
+      "nombre": "Hannover Esports e.V.",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.2,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "Hanoi Rookies Esports [Región Pendiente]": {
+      "team_key": "oe:team:7b1122e1f5214e276149b7c5a417861",
+      "nombre": "Hanoi Rookies Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.76,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-03-22"
+    },
+    "Hanwha Life Esports (LCK)": {
+      "team_key": "oe:team:3a1d18f46bcb3716ebcfcf4ef068934",
+      "nombre": "Hanwha Life Esports",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1765.43,
+      "mapas_365": 139,
+      "ultima_fecha": "2026-10-31"
+    },
+    "Hanwha Life Esports Academy [Región Pendiente]": {
+      "team_key": "oe:team:2acbd6362cc5096e13641bd088a72a6",
+      "nombre": "Hanwha Life Esports Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1527.99,
+      "mapas_365": 137,
+      "ultima_fecha": "2026-11-07"
+    },
+    "Hanwha Life Esports Challengers [Región Pendiente]": {
+      "team_key": "oe:team:2a5e5fceaa40b335ebc6b49359abf62",
+      "nombre": "Hanwha Life Esports Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1400.93,
+      "mapas_365": 99,
+      "ultima_fecha": "2026-08-24"
+    },
+    "Hooligans [Región Pendiente]": {
+      "team_key": "oe:team:05cfed851ffe67f56c8f3635cceaaeb",
+      "nombre": "Hooligans",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1475.49,
+      "mapas_365": 10,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Howl Esports [Región Pendiente]": {
+      "team_key": "oe:team:0d770dff428cbc855c233b749e4016e",
+      "nombre": "Howl Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.45,
+      "mapas_365": 19,
+      "ultima_fecha": "2026-02-18"
+    },
+    "Human Apex Predator [Región Pendiente]": {
+      "team_key": "PRMP::human apex predator",
+      "nombre": "Human Apex Predator",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.3,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-05-02"
+    },
+    "Hungkuang Falcon (弘光獵鷹) [Región Pendiente]": {
+      "team_key": "oe:team:672aa1aa4e9ac51d56830a3652dbc8b",
+      "nombre": "Hungkuang Falcon (弘光獵鷹)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1407.59,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-03-19"
+    },
+    "Hurricane of Feathers [Región Pendiente]": {
+      "team_key": "oe:team:38eebf1d7f1cbc9ee434d8bea9b33cc",
+      "nombre": "Hurricane of Feathers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1450.62,
+      "mapas_365": 13,
+      "ultima_fecha": "2025-08-22"
+    },
+    "Huskies Esports [Región Pendiente]": {
+      "team_key": "LIT::huskies esports",
+      "nombre": "Huskies Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1495.65,
+      "mapas_365": 13,
+      "ultima_fecha": "2026-05-22"
+    },
+    "Hyper Vortex Esports [Región Pendiente]": {
+      "team_key": "oe:team:53631bb6fdda56859eabf842cb2e1d5",
+      "nombre": "Hyper Vortex Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1556.47,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-03-30"
+    },
+    "Hyperion (Portuguese Team) [Región Pendiente]": {
+      "team_key": "LPLOL::hyperion (portuguese team)",
+      "nombre": "Hyperion (Portuguese Team)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.11,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-08-26"
+    },
+    "INTZ [Región Pendiente]": {
+      "team_key": "oe:team:bcb21457414eb9be1d27489ff7e8e59",
+      "nombre": "INTZ",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1527.77,
+      "mapas_365": 38,
+      "ultima_fecha": "2026-09-07"
+    },
+    "ITU Rangers [Región Pendiente]": {
+      "team_key": "TCL::itu rangers",
+      "nombre": "ITU Rangers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1536.54,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-10-11"
+    },
+    "Ici Japon Corp. Esport [Región Pendiente]": {
+      "team_key": "oe:team:7d2c778dc03e3fe0db9e45a57895b88",
+      "nombre": "Ici Japon Corp. Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.01,
+      "mapas_365": 36,
+      "ultima_fecha": "2026-08-20"
+    },
+    "Icon Esports [Región Pendiente]": {
+      "team_key": "oe:team:38c2ea4d918763cd207dc83af5b1f7f",
+      "nombre": "Icon Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1442.87,
+      "mapas_365": 24,
+      "ultima_fecha": "2026-03-31"
+    },
+    "Inferno Drive Tokyo [Región Pendiente]": {
+      "team_key": "oe:team:bfd673ec1d007cbdf359307ef6f4416",
+      "nombre": "Inferno Drive Tokyo",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1573.82,
+      "mapas_365": 37,
+      "ultima_fecha": "2026-04-19"
+    },
+    "Inferno Esports (LCP)": {
+      "team_key": "oe:team:748b9d7b874398c8e24425c73659ef6",
+      "nombre": "Inferno Esports",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1417.52,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-10-02"
+    },
+    "Inside Games [Región Pendiente]": {
+      "team_key": "oe:team:c2bd1dd17a070dbbb8df9aefb634a41",
+      "nombre": "Inside Games",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1478.46,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-02-04"
+    },
+    "Instituto Politécnico de Santarém [Región Pendiente]": {
+      "team_key": "LPLOL::instituto politécnico de santarém",
+      "nombre": "Instituto Politécnico de Santarém",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.11,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-02-13"
+    },
+    "Invictus Gaming (LPL)": {
+      "team_key": "oe:team:53a258f289c26d94431c0496a54e151",
+      "nombre": "Invictus Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1750.95,
+      "mapas_365": 144,
+      "ultima_fecha": "2026-11-08"
+    },
+    "Invokers [Región Pendiente]": {
+      "team_key": "oe:team:d3cbf48f8ad154a3f517f8b1f79d16e",
+      "nombre": "Invokers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1552.31,
+      "mapas_365": 26,
+      "ultima_fecha": "2026-06-09"
+    },
+    "Isurus Estral (LTA)": {
+      "team_key": "oe:team:ea57e93bc73880655acdc795361215b",
+      "nombre": "Isurus Estral",
+      "region": "LTA",
+      "region_validada": true,
+      "elo": 1501.75,
+      "mapas_365": 34,
+      "ultima_fecha": "2025-06-14"
+    },
+    "Isurus [Región Pendiente]": {
+      "team_key": "oe:team:5737b101780a9835142549164be1ac4",
+      "nombre": "Isurus",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1536.0,
+      "mapas_365": 21,
+      "ultima_fecha": "2025-10-08"
+    },
+    "IziDream [Región Pendiente]": {
+      "team_key": "oe:team:84bc703e28859788770611d94cf02ac",
+      "nombre": "IziDream",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1528.03,
+      "mapas_365": 60,
+      "ultima_fecha": "2025-09-14"
+    },
+    "JD Gaming (LPL)": {
+      "team_key": "oe:team:b42d0f31f2727621b963042276817c4",
+      "nombre": "JD Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1608.73,
+      "mapas_365": 189,
+      "ultima_fecha": "2026-10-12"
+    },
+    "JSK Esports [Región Pendiente]": {
+      "team_key": "oe:team:dd631b69f8b10f77cca43d43d01afc1",
+      "nombre": "JSK Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.19,
+      "mapas_365": 75,
+      "ultima_fecha": "2026-10-01"
+    },
+    "JY Gaming [Región Pendiente]": {
+      "team_key": "PCS::jy gaming",
+      "nombre": "JY Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.1,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-03-17"
+    },
+    "Joblife [Región Pendiente]": {
+      "team_key": "oe:team:7380b73561abdd86c2391e9481acd4b",
+      "nombre": "Joblife",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.12,
+      "mapas_365": 44,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Jolly Rogers [Región Pendiente]": {
+      "team_key": "oe:team:d6c9e669304c9e48286cf0c8c75d7ec",
+      "nombre": "Jolly Rogers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1497.1,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-06-23"
+    },
+    "Jörmungang [Región Pendiente]": {
+      "team_key": "oe:team:13697a0e9b7df2bbb787cca7b9fd140",
+      "nombre": "Jörmungang",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.63,
+      "mapas_365": 41,
+      "ultima_fecha": "2025-08-26"
+    },
+    "KAOS e-sport [Región Pendiente]": {
+      "team_key": "oe:team:829dfe12e8897e57883e53610867b8e",
+      "nombre": "KAOS e-sport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1441.17,
+      "mapas_365": 34,
+      "ultima_fecha": "2025-10-05"
+    },
+    "KIA.eSuba Academy [Región Pendiente]": {
+      "team_key": "oe:team:c5819326ccf3b14446406bd7ac066c3",
+      "nombre": "KIA.eSuba Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.63,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-02-05"
+    },
+    "KT Rolster (LCK)": {
+      "team_key": "oe:team:d723992568441c6bafa2658129eade7",
+      "nombre": "KT Rolster",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1668.02,
+      "mapas_365": 130,
+      "ultima_fecha": "2026-10-14"
+    },
+    "KT Rolster Academy [Región Pendiente]": {
+      "team_key": "oe:team:14ef7370c4cbc9bc08a771e3f7cbb4d",
+      "nombre": "KT Rolster Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1540.74,
+      "mapas_365": 114,
+      "ultima_fecha": "2026-10-31"
+    },
+    "KT Rolster Challengers [Región Pendiente]": {
+      "team_key": "oe:team:b9733b8e8aa341319bbaf1035198a28",
+      "nombre": "KT Rolster Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1570.88,
+      "mapas_365": 119,
+      "ultima_fecha": "2026-09-28"
+    },
+    "KaBuM! Ilha das Lendas (CBLOL)": {
+      "team_key": "oe:team:a36eecb3eab2d2a79f411e462878d26",
+      "nombre": "KaBuM! Ilha das Lendas",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1580.0,
+      "mapas_365": 69,
+      "ultima_fecha": "2026-10-12"
+    },
+    "Kaeru Gyuangu [Región Pendiente]": {
+      "team_key": "LFL2::kaeru gyuangu",
+      "nombre": "Kaeru Gyuangu",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.01,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-09-24"
+    },
+    "Karam El Sham [Región Pendiente]": {
+      "team_key": "AL::karam el sham",
+      "nombre": "Karam El Sham",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.6,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-09-10"
+    },
+    "Kareha Children [Región Pendiente]": {
+      "team_key": "LJL::kareha children",
+      "nombre": "Kareha Children",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1447.15,
+      "mapas_365": 40,
+      "ultima_fecha": "2025-05-18"
+    },
+    "Karmine Corp (LEC)": {
+      "team_key": "oe:team:f3aa9bbd924ce3af42ac53f8326bc7c",
+      "nombre": "Karmine Corp",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1660.0,
+      "mapas_365": 158,
+      "ultima_fecha": "2026-11-07"
+    },
+    "Karmine Corp Blue (LEC)": {
+      "team_key": "oe:team:42bf6c1040db8f2221ff017fa4d34e4",
+      "nombre": "Karmine Corp Blue",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1609.16,
+      "mapas_365": 103,
+      "ultima_fecha": "2026-10-10"
+    },
+    "Karmine Corp Blue Stars [Región Pendiente]": {
+      "team_key": "oe:team:343268a42863e8fc2767e02e4042de8",
+      "nombre": "Karmine Corp Blue Stars",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1630.52,
+      "mapas_365": 39,
+      "ultima_fecha": "2026-09-06"
+    },
+    "Kaufland Hangry Knights [Región Pendiente]": {
+      "team_key": "oe:team:0410783728358f6e711de31a6f1e8f9",
+      "nombre": "Kaufland Hangry Knights",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1560.25,
+      "mapas_365": 68,
+      "ultima_fecha": "2026-10-09"
+    },
+    "Kawaii Kiwis [Región Pendiente]": {
+      "team_key": "oe:team:8eb9a212591f919a353abfac0c0a52a",
+      "nombre": "Kawaii Kiwis",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.69,
+      "mapas_365": 13,
+      "ultima_fecha": "2026-09-25"
+    },
+    "Keypulse Esports [Región Pendiente]": {
+      "team_key": "oe:team:d9f29b4eac8fd2a40f5a117e294316f",
+      "nombre": "Keypulse Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.78,
+      "mapas_365": 20,
+      "ultima_fecha": "2026-02-19"
+    },
+    "Kiedyś Miałem Fun [Región Pendiente]": {
+      "team_key": "oe:team:dbe0589e5cff81fa6b163d9f30ffeee",
+      "nombre": "Kiedyś Miałem Fun",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1554.3,
+      "mapas_365": 21,
+      "ultima_fecha": "2025-03-04"
+    },
+    "Kits Esports [Región Pendiente]": {
+      "team_key": "oe:team:4862b925b651ccc7d1d5e55cf47d3b2",
+      "nombre": "Kits Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.53,
+      "mapas_365": 25,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Kiwoom DRX (LCK)": {
+      "team_key": "oe:team:1d0389df0c5eea93b04122ba167c010",
+      "nombre": "Kiwoom DRX",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1459.85,
+      "mapas_365": 106,
+      "ultima_fecha": "2026-08-22"
+    },
+    "Kiwoom DRX Academy [Región Pendiente]": {
+      "team_key": "oe:team:5b5810c2d206e7fddc9d8092cce7553",
+      "nombre": "Kiwoom DRX Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1275.54,
+      "mapas_365": 71,
+      "ultima_fecha": "2026-10-25"
+    },
+    "Kiwoom DRX Challengers [Región Pendiente]": {
+      "team_key": "oe:team:d2e8948728f7e4aeb9ee27e753315bc",
+      "nombre": "Kiwoom DRX Challengers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1510.78,
+      "mapas_365": 123,
+      "ultima_fecha": "2026-09-07"
+    },
+    "Kleyton Rhasta [Región Pendiente]": {
+      "team_key": "CD::kleyton rhasta",
+      "nombre": "Kleyton Rhasta",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.9,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-21"
+    },
+    "KrabbelGruppeAlpha [Región Pendiente]": {
+      "team_key": "PRMP::krabbelgruppealpha",
+      "nombre": "KrabbelGruppeAlpha",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.58,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "Kuma e-Sports [Región Pendiente]": {
+      "team_key": "oe:team:de89a20ecdb5c54f17223834eac8c5c",
+      "nombre": "Kuma e-Sports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1450.29,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-06-04"
+    },
+    "Kyo eSports [Región Pendiente]": {
+      "team_key": "PCS::kyo esports",
+      "nombre": "Kyo eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.99,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-03-18"
+    },
+    "L Guide Gaming [Región Pendiente]": {
+      "team_key": "oe:team:19c227daf7f7951e990a313a7af4245",
+      "nombre": "L Guide Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.36,
+      "mapas_365": 59,
+      "ultima_fecha": "2026-09-05"
+    },
+    "LEGACY5 [Región Pendiente]": {
+      "team_key": "IC::legacy5",
+      "nombre": "LEGACY5",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.66,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-11-06"
+    },
+    "LGD Gaming (LPL)": {
+      "team_key": "oe:team:5f401785b6b78326f9a46b3c6b206ed",
+      "nombre": "LGD Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1636.48,
+      "mapas_365": 123,
+      "ultima_fecha": "2026-10-13"
+    },
+    "LNG Esports (LPL)": {
+      "team_key": "oe:team:a9145b7711873f53e610fbba0493484",
+      "nombre": "LNG Esports",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1525.58,
+      "mapas_365": 75,
+      "ultima_fecha": "2026-08-19"
+    },
+    "LODIS [Región Pendiente]": {
+      "team_key": "oe:team:6d98739f80c37e5b5c2431950983a05",
+      "nombre": "LODIS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1523.19,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-10-01"
+    },
+    "LOUD (CBLOL)": {
+      "team_key": "oe:team:658a021a796aa5501503220adb38cf4",
+      "nombre": "LOUD",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1490.63,
+      "mapas_365": 88,
+      "ultima_fecha": "2026-10-03"
+    },
+    "LUA Gaming [Región Pendiente]": {
+      "team_key": "oe:team:374ab80ad8c28c38cd170e188e4aca8",
+      "nombre": "LUA Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1448.41,
+      "mapas_365": 44,
+      "ultima_fecha": "2026-08-12"
+    },
+    "LYON (LCS)": {
+      "team_key": "oe:team:da1143bf9a245b78a8dc86417de85b3",
+      "nombre": "LYON",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1650.0,
+      "mapas_365": 133,
+      "ultima_fecha": "2026-11-04"
+    },
+    "LYON Academy [Región Pendiente]": {
+      "team_key": "oe:team:6a7a3de886a10bd30d57577290fb45e",
+      "nombre": "LYON Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1434.15,
+      "mapas_365": 34,
+      "ultima_fecha": "2026-08-18"
+    },
+    "La BOMBAS [Región Pendiente]": {
+      "team_key": "oe:team:6221dfd4ed7dd55db56ecf9350c04fd",
+      "nombre": "La BOMBAS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1464.07,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-02-26"
+    },
+    "Lausanne-Sport Esports [Región Pendiente]": {
+      "team_key": "oe:team:d0d67d484dc965246efb5ad61417e55",
+      "nombre": "Lausanne-Sport Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1443.62,
+      "mapas_365": 25,
+      "ultima_fecha": "2026-08-15"
+    },
+    "Le ZOO Esport [Región Pendiente]": {
+      "team_key": "NL::le zoo esport",
+      "nombre": "Le ZOO Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.1,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-09-22"
+    },
+    "Lechuga Gaming [Región Pendiente]": {
+      "team_key": "oe:team:269606077846efea08be23b544de829",
+      "nombre": "Lechuga Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1502.3,
+      "mapas_365": 12,
+      "ultima_fecha": "2025-08-19"
+    },
+    "Lenovo Legion Honvéd [Región Pendiente]": {
+      "team_key": "oe:team:f099ce1a14c9b88426484eea075e093",
+      "nombre": "Lenovo Legion Honvéd",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.4,
+      "mapas_365": 41,
+      "ultima_fecha": "2026-09-09"
+    },
+    "Leviatan (CBLOL)": {
+      "team_key": "oe:team:53ef3d5a3ac5d88bc000eff7d87aeb3",
+      "nombre": "Leviatan",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1286.64,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-08-30"
+    },
+    "Leões Porto Salvo Esports [Región Pendiente]": {
+      "team_key": "oe:team:0957b09f054bf983fcc61228d919bef",
+      "nombre": "Leões Porto Salvo Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1504.63,
+      "mapas_365": 12,
+      "ultima_fecha": "2025-09-04"
+    },
+    "Ligre Gaming [Región Pendiente]": {
+      "team_key": "CD::ligre gaming",
+      "nombre": "Ligre Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.31,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-02-04"
+    },
+    "Lille Esport [Región Pendiente]": {
+      "team_key": "oe:team:f9d5cf621532c5ac51e0947d7098b7f",
+      "nombre": "Lille Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1466.5,
+      "mapas_365": 43,
+      "ultima_fecha": "2026-08-15"
+    },
+    "LittleSans [Región Pendiente]": {
+      "team_key": "oe:team:e8668e6835ba28cf47446c4451bbfd9",
+      "nombre": "LittleSans",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.3,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-05-01"
+    },
+    "Los Goccioles [Región Pendiente]": {
+      "team_key": "LIT::los goccioles",
+      "nombre": "Los Goccioles",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1510.97,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-09-10"
+    },
+    "Los Ratones (LEC)": {
+      "team_key": "oe:team:2d096df29ab7e32950c86e0d72fc986",
+      "nombre": "Los Ratones",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1555.47,
+      "mapas_365": 114,
+      "ultima_fecha": "2026-02-08"
+    },
+    "Lotus [Región Pendiente]": {
+      "team_key": "oe:team:068598211100000c050b32c63748313",
+      "nombre": "Lotus",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1476.84,
+      "mapas_365": 10,
+      "ultima_fecha": "2026-06-19"
+    },
+    "Luminosity Gaming [Región Pendiente]": {
+      "team_key": "oe:team:f59945d4b3a3148637047638acb88b7",
+      "nombre": "Luminosity Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1625.1,
+      "mapas_365": 60,
+      "ultima_fecha": "2025-10-12"
+    },
+    "Lund Esports Organization [Región Pendiente]": {
+      "team_key": "oe:team:0f47b3270fb312dca25d0e5c336646d",
+      "nombre": "Lund Esports Organization",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.13,
+      "mapas_365": 43,
+      "ultima_fecha": "2026-08-17"
+    },
+    "Lundqvist Lightside [Región Pendiente]": {
+      "team_key": "oe:team:91e745607dea86d98f6307553e0491d",
+      "nombre": "Lundqvist Lightside",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.11,
+      "mapas_365": 24,
+      "ultima_fecha": "2026-08-17"
+    },
+    "Lupus Esports [Región Pendiente]": {
+      "team_key": "oe:team:1b4462a50541e063fc148be4082fd0b",
+      "nombre": "Lupus Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1442.34,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-08-13"
+    },
+    "LØS (CBLOL)": {
+      "team_key": "oe:team:ea65e6cc48a9be50fc5334369a5fca5",
+      "nombre": "LØS",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1580.0,
+      "mapas_365": 122,
+      "ultima_fecha": "2026-10-31"
+    },
+    "MGN Vikings Academy [Región Pendiente]": {
+      "team_key": "oe:team:6a7710fb4e287e8ef741ab87b070ad0",
+      "nombre": "MGN Vikings Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1531.76,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-06-22"
+    },
+    "MGN Vikings Esports (LCP)": {
+      "team_key": "oe:team:fe099196385a285d6d6edde504dc1f6",
+      "nombre": "MGN Vikings Esports",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1441.17,
+      "mapas_365": 85,
+      "ultima_fecha": "2025-10-09"
+    },
+    "MVK Esports (LCP)": {
+      "team_key": "oe:team:bc3824b0bbb8139d16109178faa4822",
+      "nombre": "MVK Esports",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1479.78,
+      "mapas_365": 91,
+      "ultima_fecha": "2026-10-18"
+    },
+    "MVK Esports Academy [Región Pendiente]": {
+      "team_key": "oe:team:311b75248911cd31fe0c9cc0ba40215",
+      "nombre": "MVK Esports Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1551.82,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-10-11"
+    },
+    "MY STAR [Región Pendiente]": {
+      "team_key": "oe:team:f4e28ce02dea2124a77a47a70ac961f",
+      "nombre": "MY STAR",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1457.01,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-07-22"
+    },
+    "Macko Academy [Región Pendiente]": {
+      "team_key": "oe:team:d325595c2dc6c201185ffd6dfd598ad",
+      "nombre": "Macko Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1481.13,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-02-02"
+    },
+    "Macko Esports [Región Pendiente]": {
+      "team_key": "oe:team:a2e63aee03585f0b37ff4cad936e349",
+      "nombre": "Macko Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1566.68,
+      "mapas_365": 16,
+      "ultima_fecha": "2025-03-19"
+    },
+    "Macko Invictus [Región Pendiente]": {
+      "team_key": "LIT::macko invictus",
+      "nombre": "Macko Invictus",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.85,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-09-05"
+    },
+    "Magaza Esports [Región Pendiente]": {
+      "team_key": "oe:team:8b7f6ca4d6c6251072fa4044da4d8b3",
+      "nombre": "Magaza Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1562.23,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-10-02"
+    },
+    "Malvinas Gaming [Región Pendiente]": {
+      "team_key": "oe:team:d5772fdb1ae7fcc8046fa2e056a8715",
+      "nombre": "Malvinas Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.69,
+      "mapas_365": 42,
+      "ultima_fecha": "2026-08-04"
+    },
+    "Maryville University (LCS)": {
+      "team_key": "oe:team:9336ce46babf314b50e3a103506ae0a",
+      "nombre": "Maryville University",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1562.64,
+      "mapas_365": 77,
+      "ultima_fecha": "2026-10-13"
+    },
+    "Maze Gaming [Región Pendiente]": {
+      "team_key": "oe:team:ec984a85fa876a52f448869c93cd93b",
+      "nombre": "Maze Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1535.32,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-09-01"
+    },
+    "Meavedron [Región Pendiente]": {
+      "team_key": "oe:team:3ab1da3e7d4f6beb00abafe38746ebd",
+      "nombre": "Meavedron",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1516.41,
+      "mapas_365": 63,
+      "ultima_fecha": "2026-09-16"
+    },
+    "Melilla Titans [Región Pendiente]": {
+      "team_key": "oe:team:d03e93c97146427042dc20fff5de7f1",
+      "nombre": "Melilla Titans",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-30"
+    },
+    "Mental Over Tempo [Región Pendiente]": {
+      "team_key": "EBL::mental over tempo",
+      "nombre": "Mental Over Tempo",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.11,
+      "mapas_365": 8,
+      "ultima_fecha": "2025-05-22"
+    },
+    "Metin2 Enjoyers [Región Pendiente]": {
+      "team_key": "PRMP::metin2 enjoyers",
+      "nombre": "Metin2 Enjoyers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.93,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "Mighty Eagles [Región Pendiente]": {
+      "team_key": "HW::mighty eagles",
+      "nombre": "Mighty Eagles",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.47,
+      "mapas_365": 5,
+      "ultima_fecha": "2025-01-30"
+    },
+    "Mila Gaming [Región Pendiente]": {
+      "team_key": "oe:team:42c61eed1dbfc09e86376ebdf7adaab",
+      "nombre": "Mila Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.19,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-06-05"
+    },
+    "Misa Esports [Región Pendiente]": {
+      "team_key": "oe:team:196ea640b81c54e20e32b6294ab9769",
+      "nombre": "Misa Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 100,
+      "ultima_fecha": "2026-06-13"
+    },
+    "Miðgarð Esports [Región Pendiente]": {
+      "team_key": "LIT::miðgarð esports",
+      "nombre": "Miðgarð Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-28"
+    },
+    "Monta Club [Región Pendiente]": {
+      "team_key": "oe:team:9c47b9a7c8357263dafdcfb72b1fc11",
+      "nombre": "Monta Club",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1440.61,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-06-26"
+    },
+    "Movistar KOI (LEC)": {
+      "team_key": "oe:team:4acc40654379b4da680be1bd3129dfa",
+      "nombre": "Movistar KOI",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1550.86,
+      "mapas_365": 117,
+      "ultima_fecha": "2026-10-31"
+    },
+    "Movistar KOI Fénix [Región Pendiente]": {
+      "team_key": "oe:team:86dbb7cea91eaf08738bdc93a8442ce",
+      "nombre": "Movistar KOI Fénix",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 109,
+      "ultima_fecha": "2026-10-13"
+    },
+    "Myth Esports [Región Pendiente]": {
+      "team_key": "oe:team:04bb54d81b8d6daaaf0eee289e9eb03",
+      "nombre": "Myth Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1447.68,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-09-03"
+    },
+    "Münster Esports - Golden Goats [Región Pendiente]": {
+      "team_key": "PRMP::münster esports - golden goats",
+      "nombre": "Münster Esports - Golden Goats",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.15,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "NCG Esports [Región Pendiente]": {
+      "team_key": "oe:team:011189a0eb0a0e2c68c95fe91a98f70",
+      "nombre": "NCG Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1502.24,
+      "mapas_365": 25,
+      "ultima_fecha": "2026-07-12"
+    },
+    "NEO ZEPHYR [Región Pendiente]": {
+      "team_key": "LFL2::neo zephyr",
+      "nombre": "NEO ZEPHYR",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.32,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-09-23"
+    },
+    "NGU eSports [Región Pendiente]": {
+      "team_key": "oe:team:9b7f0bef2d0cd003274bb6046b59b98",
+      "nombre": "NGU eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1519.02,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-06-26"
+    },
+    "NORD Esports [Región Pendiente]": {
+      "team_key": "oe:team:6ef01b22224b92f917d70dd9f33568b",
+      "nombre": "NORD Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1580.24,
+      "mapas_365": 56,
+      "ultima_fecha": "2025-08-20"
+    },
+    "NORTHERNGRADE ESPORTS [Región Pendiente]": {
+      "team_key": "LPLOL::northerngrade esports",
+      "nombre": "NORTHERNGRADE ESPORTS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.02,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-08-20"
+    },
+    "NORTHS FURY [Región Pendiente]": {
+      "team_key": "LPLOL::norths fury",
+      "nombre": "NORTHS FURY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.25,
+      "mapas_365": 7,
+      "ultima_fecha": "2025-08-29"
+    },
+    "NOVEX [Región Pendiente]": {
+      "team_key": "oe:team:712397f5e921b372b59b907a485387e",
+      "nombre": "NOVEX",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1519.55,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-04-19"
+    },
+    "NRG [Región Pendiente]": {
+      "team_key": "oe:team:e758ebe9a5a2cc81b9c8078479c2d87",
+      "nombre": "NRG",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1562.33,
+      "mapas_365": 50,
+      "ultima_fecha": "2026-09-09"
+    },
+    "Natus Vincere (LEC)": {
+      "team_key": "oe:team:d2ba9f92d85cff67d60aaad88e61048",
+      "nombre": "Natus Vincere",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1535.89,
+      "mapas_365": 92,
+      "ultima_fecha": "2026-10-08"
+    },
+    "Near Airport [Región Pendiente]": {
+      "team_key": "oe:team:e7da30846ab7b1224900ea5a0e6d8bb",
+      "nombre": "Near Airport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1536.82,
+      "mapas_365": 34,
+      "ultima_fecha": "2025-05-30"
+    },
+    "Nerd's Gangster's Carecas [Región Pendiente]": {
+      "team_key": "CD::nerd's gangster's carecas",
+      "nombre": "Nerd's Gangster's Carecas",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1508.18,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-03-01"
+    },
+    "Never Give Up [Región Pendiente]": {
+      "team_key": "oe:team:254c1e7c80edaef162a904cdefa435c",
+      "nombre": "Never Give Up",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1466.26,
+      "mapas_365": 23,
+      "ultima_fecha": "2025-07-19"
+    },
+    "New Generation Gaming [Región Pendiente]": {
+      "team_key": "HLL::new generation gaming",
+      "nombre": "New Generation Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.86,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-11-13"
+    },
+    "New Meta [Región Pendiente]": {
+      "team_key": "oe:team:b8cbf95996f731f1a69e7b713b81542",
+      "nombre": "New Meta",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1582.39,
+      "mapas_365": 69,
+      "ultima_fecha": "2026-09-06"
+    },
+    "NextGeneration Esports [Región Pendiente]": {
+      "team_key": "oe:team:adcf619d451ca4ce696d1fb0f83bd29",
+      "nombre": "NextGeneration Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1421.67,
+      "mapas_365": 40,
+      "ultima_fecha": "2026-06-03"
+    },
+    "Ngựa Hí Esports [Región Pendiente]": {
+      "team_key": "oe:team:8f0f0815d83d438e9a4f6df7b0c2d7c",
+      "nombre": "Ngựa Hí Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1463.4,
+      "mapas_365": 9,
+      "ultima_fecha": "2026-03-14"
+    },
+    "Nice Try [Región Pendiente]": {
+      "team_key": "LPLOL::nice try",
+      "nombre": "Nice Try",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.34,
+      "mapas_365": 7,
+      "ultima_fecha": "2025-05-13"
+    },
+    "Night Cap [Región Pendiente]": {
+      "team_key": "LJL::night cap",
+      "nombre": "Night Cap",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1489.23,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-03-07"
+    },
+    "Nightbirds [Región Pendiente]": {
+      "team_key": "oe:team:785213aebf3ebc4bf4e9aeef665d698",
+      "nombre": "Nightbirds",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 87,
+      "ultima_fecha": "2026-10-02"
+    },
+    "Nigma Galaxy [Región Pendiente]": {
+      "team_key": "oe:team:c6aa23f2afcbe6fc281c7bb9b96c843",
+      "nombre": "Nigma Galaxy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1420.53,
+      "mapas_365": 27,
+      "ultima_fecha": "2025-05-09"
+    },
+    "Nine Lives Esports [Región Pendiente]": {
+      "team_key": "oe:team:e844ad0d1279650d14e86dce4e0876b",
+      "nombre": "Nine Lives Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.56,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-06-18"
+    },
+    "Ninjas in Pyjamas (LPL)": {
+      "team_key": "oe:team:48d7941ccbd5b89aca46c57b0c2f8fb",
+      "nombre": "Ninjas in Pyjamas",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1723.51,
+      "mapas_365": 111,
+      "ultima_fecha": "2026-09-06"
+    },
+    "No Barry Berry [Región Pendiente]": {
+      "team_key": "PCS::no barry berry",
+      "nombre": "No Barry Berry",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.76,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-03-18"
+    },
+    "Nocturne Gale [Región Pendiente]": {
+      "team_key": "oe:team:7ec8796996a3f88bc9c94d9214ef13f",
+      "nombre": "Nocturne Gale",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1552.0,
+      "mapas_365": 48,
+      "ultima_fecha": "2025-11-13"
+    },
+    "Nongshim Esports Academy [Región Pendiente]": {
+      "team_key": "oe:team:7c64febcd5ccff13dcd035dc6867a00",
+      "nombre": "Nongshim Esports Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1524.02,
+      "mapas_365": 107,
+      "ultima_fecha": "2026-09-09"
+    },
+    "Nongshim RedForce (LCK)": {
+      "team_key": "oe:team:5cd2cd09ec94296f605dd13a2924d6c",
+      "nombre": "Nongshim RedForce",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1545.59,
+      "mapas_365": 121,
+      "ultima_fecha": "2026-08-27"
+    },
+    "Nongshim RedForce Academy [Región Pendiente]": {
+      "team_key": "oe:team:ff07fcf769a41fa17ded4746368d6c7",
+      "nombre": "Nongshim RedForce Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1447.94,
+      "mapas_365": 123,
+      "ultima_fecha": "2026-10-25"
+    },
+    "Nothin'Here (LCP)": {
+      "team_key": "oe:team:66b842b98ff8597a97351d8ed4848ab",
+      "nombre": "Nothin'Here",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1432.19,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-11-12"
+    },
+    "Noxium [Región Pendiente]": {
+      "team_key": "HLL::noxium",
+      "nombre": "Noxium",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.35,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-11-15"
+    },
+    "Nugget enterprises [Región Pendiente]": {
+      "team_key": "CD::nugget enterprises",
+      "nombre": "Nugget enterprises",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1484.71,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-21"
+    },
+    "ODD Esports [Región Pendiente]": {
+      "team_key": "oe:team:dc02a128e3246c9c9819777fca172ef",
+      "nombre": "ODD Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1417.09,
+      "mapas_365": 33,
+      "ultima_fecha": "2025-08-17"
+    },
+    "Observant Force [Región Pendiente]": {
+      "team_key": "oe:team:d4f88428cadf8b707ceefe540ffb048",
+      "nombre": "Observant Force",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.37,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-01-30"
+    },
+    "Obsidian Oath [Región Pendiente]": {
+      "team_key": "LIT::obsidian oath",
+      "nombre": "Obsidian Oath",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1487.21,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-05-16"
+    },
+    "Ocean & Kimi Tournament Alliance [Región Pendiente]": {
+      "team_key": "oe:team:dc9425337d6c0938db83480342d9424",
+      "nombre": "Ocean & Kimi Tournament Alliance",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.68,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-27"
+    },
+    "Odivelas Sports Club [Región Pendiente]": {
+      "team_key": "oe:team:fca935f82fd01de843aa2799eb575ea",
+      "nombre": "Odivelas Sports Club",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1535.02,
+      "mapas_365": 47,
+      "ultima_fecha": "2025-10-07"
+    },
+    "Oh My God (LPL)": {
+      "team_key": "oe:team:f4c4528c6981e104a11ea7548630c23",
+      "nombre": "Oh My God",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1511.02,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-05-15"
+    },
+    "Once Upon A Team [Región Pendiente]": {
+      "team_key": "oe:team:e1cbefa2c9766f5deaa96d958a31e89",
+      "nombre": "Once Upon A Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1445.88,
+      "mapas_365": 54,
+      "ultima_fecha": "2026-10-08"
+    },
+    "One More Esports [Región Pendiente]": {
+      "team_key": "oe:team:ca663b1c89065ae6491db8e9cd5c305",
+      "nombre": "One More Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1456.8,
+      "mapas_365": 74,
+      "ultima_fecha": "2026-11-20"
+    },
+    "One Round Specialists [Región Pendiente]": {
+      "team_key": "PCS::one round specialists",
+      "nombre": "One Round Specialists",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.81,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-04-27"
+    },
+    "Onion Team [Región Pendiente]": {
+      "team_key": "oe:team:7119e0d00f85f16ce1fc32c5862f3d6",
+      "nombre": "Onion Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1411.91,
+      "mapas_365": 38,
+      "ultima_fecha": "2026-09-02"
+    },
+    "Only The Family [Región Pendiente]": {
+      "team_key": "oe:team:16892a829dbd3d751668fa567e41748",
+      "nombre": "Only The Family",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.54,
+      "mapas_365": 20,
+      "ultima_fecha": "2026-09-23"
+    },
+    "Orzeł Barcząca Esports [Región Pendiente]": {
+      "team_key": "oe:team:99da90dcff59165c6007c4d57bc47eb",
+      "nombre": "Orzeł Barcząca Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.86,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-07-26"
+    },
+    "Otter Side [Región Pendiente]": {
+      "team_key": "oe:team:42c66b75a01e703aa898e9c22ad6ce1",
+      "nombre": "Otter Side",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1557.34,
+      "mapas_365": 65,
+      "ultima_fecha": "2026-10-01"
+    },
+    "Ovos Moles eSports [Región Pendiente]": {
+      "team_key": "LPLOL::ovos moles esports",
+      "nombre": "Ovos Moles eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.01,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-02-13"
+    },
+    "Oxygen Gaming [Región Pendiente]": {
+      "team_key": "oe:team:f559203c4bdf14dbfb2e440de75d53e",
+      "nombre": "Oxygen Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.11,
+      "mapas_365": 44,
+      "ultima_fecha": "2025-11-06"
+    },
+    "Ozarox Esports [Región Pendiente]": {
+      "team_key": "oe:team:4279656a6e1da347d3f03d61764ee2f",
+      "nombre": "Ozarox Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1501.58,
+      "mapas_365": 17,
+      "ultima_fecha": "2026-05-26"
+    },
+    "P11 Esports [Región Pendiente]": {
+      "team_key": "oe:team:51815048971b363597530c6d350a27f",
+      "nombre": "P11 Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.37,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-09-13"
+    },
+    "PCIFIC Esports [Región Pendiente]": {
+      "team_key": "oe:team:7ba6ff95bd253626fa2956aef446720",
+      "nombre": "PCIFIC Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1546.9,
+      "mapas_365": 79,
+      "ultima_fecha": "2026-10-02"
+    },
+    "PREDIQT [Región Pendiente]": {
+      "team_key": "CD::prediqt",
+      "nombre": "PREDIQT",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.62,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-05-22"
+    },
+    "PRINCIPALITY [Región Pendiente]": {
+      "team_key": "oe:team:d58a84867e710510653aaecb2723984",
+      "nombre": "PRINCIPALITY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.58,
+      "mapas_365": 9,
+      "ultima_fecha": "2025-03-24"
+    },
+    "PSG Talon (LCP)": {
+      "team_key": "oe:team:4880b157399745e82e26e229d8bbf48",
+      "nombre": "PSG Talon",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1442.99,
+      "mapas_365": 89,
+      "ultima_fecha": "2025-10-19"
+    },
+    "PSG Talon Academy [Región Pendiente]": {
+      "team_key": "oe:team:7c1df37eb66c8c498b823787634c4bc",
+      "nombre": "PSG Talon Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1519.48,
+      "mapas_365": 67,
+      "ultima_fecha": "2025-08-30"
+    },
+    "PaiDA Miwan Bao [Región Pendiente]": {
+      "team_key": "PCS::paida miwan bao",
+      "nombre": "PaiDA Miwan Bao",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.55,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-03-17"
+    },
+    "Pandinhas [Región Pendiente]": {
+      "team_key": "CD::pandinhas",
+      "nombre": "Pandinhas",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1487.12,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-21"
+    },
+    "Panelão LHC [Región Pendiente]": {
+      "team_key": "LPLOL::panelão lhc",
+      "nombre": "Panelão LHC",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.32,
+      "mapas_365": 1,
+      "ultima_fecha": "2026-08-06"
+    },
+    "Papara SuperMassive [Región Pendiente]": {
+      "team_key": "oe:team:5203ff881d5c82c5f720eb3a2f3b44c",
+      "nombre": "Papara SuperMassive",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1497.79,
+      "mapas_365": 64,
+      "ultima_fecha": "2025-08-31"
+    },
+    "Papo Secos [Región Pendiente]": {
+      "team_key": "LPLOL::papo secos",
+      "nombre": "Papo Secos",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.15,
+      "mapas_365": 5,
+      "ultima_fecha": "2025-08-31"
+    },
+    "Paputs Gaming [Región Pendiente]": {
+      "team_key": "LRS::paputs gaming",
+      "nombre": "Paputs Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.09,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-06-17"
+    },
+    "Paranormal Invaders [Región Pendiente]": {
+      "team_key": "HLL::paranormal invaders",
+      "nombre": "Paranormal Invaders",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.32,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-19"
+    },
+    "Partizan Esports [Región Pendiente]": {
+      "team_key": "oe:team:e42ade212c09777da0f54bffe481f6d",
+      "nombre": "Partizan Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.87,
+      "mapas_365": 7,
+      "ultima_fecha": "2025-02-26"
+    },
+    "Partizan Sangal [Región Pendiente]": {
+      "team_key": "oe:team:a66e91a2f91dd5b797328cdebf35039",
+      "nombre": "Partizan Sangal",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 88,
+      "ultima_fecha": "2026-06-11"
+    },
+    "Periquitos Zangados Gaming [Región Pendiente]": {
+      "team_key": "LPLOL::periquitos zangados gaming",
+      "nombre": "Periquitos Zangados Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1500.05,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-02-26"
+    },
+    "Permitta eSports [Región Pendiente]": {
+      "team_key": "PRMP::permitta esports",
+      "nombre": "Permitta eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.93,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-05-02"
+    },
+    "Polar Squad Esports [Región Pendiente]": {
+      "team_key": "oe:team:28bd4f4351e19c337f79665da9d649c",
+      "nombre": "Polar Squad Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1396.13,
+      "mapas_365": 29,
+      "ultima_fecha": "2026-07-19"
+    },
+    "Priority [Región Pendiente]": {
+      "team_key": "oe:team:502996d9790340c5fd7b86a5b93b1c9",
+      "nombre": "Priority",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.44,
+      "mapas_365": 14,
+      "ultima_fecha": "2026-02-24"
+    },
+    "Project Conquerors [Región Pendiente]": {
+      "team_key": "oe:team:ad003d7f74930eeab29a6029c3b9f52",
+      "nombre": "Project Conquerors",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1537.57,
+      "mapas_365": 57,
+      "ultima_fecha": "2026-09-15"
+    },
+    "Pulse Star [Región Pendiente]": {
+      "team_key": "oe:team:2b5d8344f95980c907bc6d7e7e59777",
+      "nombre": "Pulse Star",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1430.99,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-06-23"
+    },
+    "Pyramid IV Esports [Región Pendiente]": {
+      "team_key": "oe:team:7a2fa3a580667f65f07b88bbc00d31e",
+      "nombre": "Pyramid IV Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1460.87,
+      "mapas_365": 49,
+      "ultima_fecha": "2026-09-23"
+    },
+    "PÊEK Gaming [Región Pendiente]": {
+      "team_key": "oe:team:db4e98d03fec12b08cb7a80b739c446",
+      "nombre": "PÊEK Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.84,
+      "mapas_365": 19,
+      "ultima_fecha": "2025-05-20"
+    },
+    "QT DIG∞ (LCP)": {
+      "team_key": "oe:team:984c3ce601b35d7617ad0bc8570946c",
+      "nombre": "QT DIG∞",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1597.78,
+      "mapas_365": 53,
+      "ultima_fecha": "2025-10-01"
+    },
+    "RAMPAGE [Región Pendiente]": {
+      "team_key": "oe:team:842089a35482792bc4fb80de7cc5d56",
+      "nombre": "RAMPAGE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.31,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-05-23"
+    },
+    "RATZ [Región Pendiente]": {
+      "team_key": "oe:team:d4c26280fdaf9d5282dd54a0e38056f",
+      "nombre": "RATZ",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1453.02,
+      "mapas_365": 27,
+      "ultima_fecha": "2025-05-14"
+    },
+    "RAYN Clocks [Región Pendiente]": {
+      "team_key": "oe:team:d8e5b2802083135d9056d7d02d92f73",
+      "nombre": "RAYN Clocks",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.8,
+      "mapas_365": 49,
+      "ultima_fecha": "2026-07-24"
+    },
+    "RED Academy [Región Pendiente]": {
+      "team_key": "oe:team:391e50581a00cea9f06b2d845b4de05",
+      "nombre": "RED Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1450.95,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-08-11"
+    },
+    "RED Canids (CBLOL)": {
+      "team_key": "oe:team:67169969ecc058b307edfa9c6b7a3c0",
+      "nombre": "RED Canids",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1434.59,
+      "mapas_365": 98,
+      "ultima_fecha": "2026-10-08"
+    },
+    "REDPack Esports [Región Pendiente]": {
+      "team_key": "oe:team:314949f363d8e988f61dccc0cd7a121",
+      "nombre": "REDPack Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.95,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-08-19"
+    },
+    "REJECT [Región Pendiente]": {
+      "team_key": "oe:team:59b228d9fec9b88833bfe5d812ed8ad",
+      "nombre": "REJECT",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1650.53,
+      "mapas_365": 50,
+      "ultima_fecha": "2025-09-15"
+    },
+    "RLX Esports [Región Pendiente]": {
+      "team_key": "oe:team:722d77867e22e3b96da8b96258451b5",
+      "nombre": "RLX Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.4,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-09-02"
+    },
+    "RMD Gaming [Región Pendiente]": {
+      "team_key": "oe:team:dda6ba75013b75ee7672f7baecc2b53",
+      "nombre": "RMD Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.88,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-08-31"
+    },
+    "ROSSMANN Centaurs [Región Pendiente]": {
+      "team_key": "oe:team:e46f2dda10740009ffb0c01498dc5ce",
+      "nombre": "ROSSMANN Centaurs",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.75,
+      "mapas_365": 62,
+      "ultima_fecha": "2026-08-25"
+    },
+    "Radical Pop Gaming [Región Pendiente]": {
+      "team_key": "LJL::radical pop gaming",
+      "nombre": "Radical Pop Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1400.97,
+      "mapas_365": 19,
+      "ultima_fecha": "2025-05-18"
+    },
+    "Rage Bait e-Sports [Región Pendiente]": {
+      "team_key": "LPLOL::rage bait e-sports",
+      "nombre": "Rage Bait e-Sports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.94,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-02-12"
+    },
+    "Ramboot Club [Región Pendiente]": {
+      "team_key": "oe:team:d17ce7a4192b52f8e1daf94c381c75f",
+      "nombre": "Ramboot Club",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.54,
+      "mapas_365": 47,
+      "ultima_fecha": "2025-11-13"
+    },
+    "Reignfall [Región Pendiente]": {
+      "team_key": "oe:team:4f07b9ebf6752f21ca107b0c2768981",
+      "nombre": "Reignfall",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1481.64,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-09-04"
+    },
+    "Revolution Victory X [Región Pendiente]": {
+      "team_key": "LJL::revolution victory x",
+      "nombre": "Revolution Victory X",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1428.62,
+      "mapas_365": 10,
+      "ultima_fecha": "2026-02-08"
+    },
+    "Rich Gang [Región Pendiente]": {
+      "team_key": "oe:team:2b20d0fcdb72f7b490eb1dc468136cf",
+      "nombre": "Rich Gang",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.03,
+      "mapas_365": 18,
+      "ultima_fecha": "2026-08-12"
+    },
+    "Rise Gaming [Región Pendiente]": {
+      "team_key": "oe:team:58af275511abd4695afad70410859ef",
+      "nombre": "Rise Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1420.79,
+      "mapas_365": 34,
+      "ultima_fecha": "2025-09-16"
+    },
+    "Rising Gaming [Región Pendiente]": {
+      "team_key": "oe:team:aa1ddb996190d827c23e751513f9e73",
+      "nombre": "Rising Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1610.87,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-06-14"
+    },
+    "RogerSaMa [Región Pendiente]": {
+      "team_key": "oe:team:038154f1522a77a36a991c60fbe6f81",
+      "nombre": "RogerSaMa",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.18,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-08-10"
+    },
+    "Rogue (LEC)": {
+      "team_key": "oe:team:cd62e47544f14f1d239afa659b9d243",
+      "nombre": "Rogue",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1390.06,
+      "mapas_365": 27,
+      "ultima_fecha": "2025-05-12"
+    },
+    "Role Swappers [Región Pendiente]": {
+      "team_key": "LPLOL::role swappers",
+      "nombre": "Role Swappers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1478.53,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-08-13"
+    },
+    "Ronaldo Team [Región Pendiente]": {
+      "team_key": "LPLOL::ronaldo team",
+      "nombre": "Ronaldo Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.8,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-05-29"
+    },
+    "Royal Never Give Up (LPL)": {
+      "team_key": "oe:team:73f3126d91d35faa5d5ce34abadb865",
+      "nombre": "Royal Never Give Up",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1498.65,
+      "mapas_365": 28,
+      "ultima_fecha": "2025-05-10"
+    },
+    "Ruddy Corporation [Región Pendiente]": {
+      "team_key": "oe:team:b1db6fe70c0141676d7a2e2660bd869",
+      "nombre": "Ruddy Corporation",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1595.43,
+      "mapas_365": 62,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Rumble Victory eSports [Región Pendiente]": {
+      "team_key": "CD::rumble victory esports",
+      "nombre": "Rumble Victory eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-05-21"
+    },
+    "S2G Esports [Región Pendiente]": {
+      "team_key": "oe:team:581b95c3b11bbb543bdcf385aa2a23d",
+      "nombre": "S2G Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1552.2,
+      "mapas_365": 27,
+      "ultima_fecha": "2026-03-15"
+    },
+    "SDM Tigres [Región Pendiente]": {
+      "team_key": "oe:team:804b7284c54110d826f11a5a521ab69",
+      "nombre": "SDM Tigres",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1501.71,
+      "mapas_365": 63,
+      "ultima_fecha": "2026-08-12"
+    },
+    "SINS Esports [Región Pendiente]": {
+      "team_key": "oe:team:a288f7a515a6cc02f21acdb9b593cf2",
+      "nombre": "SINS Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1523.97,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-02-25"
+    },
+    "SK Gaming (LEC)": {
+      "team_key": "oe:team:75760dca486d4682426196b76bd1a54",
+      "nombre": "SK Gaming",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1426.88,
+      "mapas_365": 56,
+      "ultima_fecha": "2026-08-29"
+    },
+    "SK Gaming Avarosa [Región Pendiente]": {
+      "team_key": "oe:team:13d34a1eae195b0b8cb9f52b2030f32",
+      "nombre": "SK Gaming Avarosa",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.29,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "SN CyberCore Esports [Región Pendiente]": {
+      "team_key": "oe:team:4d7210b1c06aa728a46dc1aa2544830",
+      "nombre": "SN CyberCore Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.79,
+      "mapas_365": 48,
+      "ultima_fecha": "2026-09-27"
+    },
+    "SNOOZE Esports [Región Pendiente]": {
+      "team_key": "oe:team:d0cd5a00349efaf7a3b8df54e1357e2",
+      "nombre": "SNOOZE Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1481.41,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-06-11"
+    },
+    "SPAXFAMILY [Región Pendiente]": {
+      "team_key": "oe:team:f8bda4438c61733a7b97b36633ee3a0",
+      "nombre": "SPAXFAMILY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.76,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-02-19"
+    },
+    "SPIKE Syndicate [Región Pendiente]": {
+      "team_key": "oe:team:21903b00a2d96c19ca87cb0e4b28527",
+      "nombre": "SPIKE Syndicate",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.64,
+      "mapas_365": 52,
+      "ultima_fecha": "2026-08-20"
+    },
+    "STAINED [Región Pendiente]": {
+      "team_key": "CD::stained",
+      "nombre": "STAINED",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.49,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-03-01"
+    },
+    "SU Esports [Región Pendiente]": {
+      "team_key": "oe:team:550d8628f0abbb58e80290de49c50c5",
+      "nombre": "SU Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1519.89,
+      "mapas_365": 79,
+      "ultima_fecha": "2026-09-29"
+    },
+    "SabOOr T1 [Región Pendiente]": {
+      "team_key": "CD::saboor t1",
+      "nombre": "SabOOr T1",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.9,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-02-27"
+    },
+    "Saigon Secret [Región Pendiente]": {
+      "team_key": "oe:team:b58f7f4a97ead24b49916205613b557",
+      "nombre": "Saigon Secret",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.04,
+      "mapas_365": 30,
+      "ultima_fecha": "2025-06-20"
+    },
+    "Saigon Warriors (LCP)": {
+      "team_key": "oe:team:ae60cc9a2621d479d88fb39258c8e44",
+      "nombre": "Saigon Warriors",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1579.03,
+      "mapas_365": 76,
+      "ultima_fecha": "2026-11-13"
+    },
+    "Saving OCE (LCP)": {
+      "team_key": "oe:team:ebc9eb627be881661502ce98e356359",
+      "nombre": "Saving OCE",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1390.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-10-01"
+    },
+    "Senshi eSports [Región Pendiente]": {
+      "team_key": "oe:team:9b09acb83880c52f76efbb9b6d17c2d",
+      "nombre": "Senshi eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1527.93,
+      "mapas_365": 80,
+      "ultima_fecha": "2026-10-01"
+    },
+    "Sentinels (LCS)": {
+      "team_key": "oe:team:f90422f1cbcb24bc2a855202582ec29",
+      "nombre": "Sentinels",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1480.97,
+      "mapas_365": 85,
+      "ultima_fecha": "2026-09-18"
+    },
+    "Seven Dark [Región Pendiente]": {
+      "team_key": "oe:team:2ab090cf81f9367248a25ca61a1568a",
+      "nombre": "Seven Dark",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1427.49,
+      "mapas_365": 48,
+      "ultima_fecha": "2026-07-14"
+    },
+    "Shadow Keepers Esports [Región Pendiente]": {
+      "team_key": "oe:team:f35108ed5676ca98cb22aea66e5d7d7",
+      "nombre": "Shadow Keepers Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1513.5,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-06-01"
+    },
+    "Shark Attack [Región Pendiente]": {
+      "team_key": "oe:team:277854a027023db84dfec55c790b3b9",
+      "nombre": "Shark Attack",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.58,
+      "mapas_365": 9,
+      "ultima_fecha": "2026-10-10"
+    },
+    "Shifters (LEC)": {
+      "team_key": "oe:team:a2065488a11a2c0a2403a7b347eec61",
+      "nombre": "Shifters",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1421.32,
+      "mapas_365": 59,
+      "ultima_fecha": "2026-08-30"
+    },
+    "Shopify Rebellion (LCS)": {
+      "team_key": "oe:team:b360f1d729b0a8e0f29a5243c4200fa",
+      "nombre": "Shopify Rebellion",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1458.88,
+      "mapas_365": 66,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Sicar Esports [Región Pendiente]": {
+      "team_key": "oe:team:2facdac25fac9b0db3b80bf3a089e88",
+      "nombre": "Sicar Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1512.62,
+      "mapas_365": 36,
+      "ultima_fecha": "2025-09-30"
+    },
+    "Silent Storm Esports [Región Pendiente]": {
+      "team_key": "oe:team:bfafe5bf7e0d1e10487b866e11bc421",
+      "nombre": "Silent Storm Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1476.21,
+      "mapas_365": 7,
+      "ultima_fecha": "2025-03-09"
+    },
+    "SillySilly Gaming [Región Pendiente]": {
+      "team_key": "oe:team:d1e1650f1deb26015830265d2bcf479",
+      "nombre": "SillySilly Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1550.44,
+      "mapas_365": 27,
+      "ultima_fecha": "2026-09-05"
+    },
+    "Skillcamp [Región Pendiente]": {
+      "team_key": "oe:team:b659295189ec2ddd1a30e39fd3a0bd8",
+      "nombre": "Skillcamp",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1560.13,
+      "mapas_365": 67,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Slam Dunk [Región Pendiente]": {
+      "team_key": "AL::slam dunk",
+      "nombre": "Slam Dunk",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1464.57,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-11-18"
+    },
+    "Solary [Región Pendiente]": {
+      "team_key": "oe:team:90938c428db11f6e372f5c6833b9743",
+      "nombre": "Solary",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 127,
+      "ultima_fecha": "2026-10-22"
+    },
+    "Soul's Heart Esport [Región Pendiente]": {
+      "team_key": "oe:team:eeffdb07120d60e9780e6a9e74ebe0f",
+      "nombre": "Soul's Heart Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1483.47,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-06-15"
+    },
+    "Spartans EU [Región Pendiente]": {
+      "team_key": "oe:team:47b42682b2e385ccdd4ad721b279c86",
+      "nombre": "Spartans EU",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.91,
+      "mapas_365": 34,
+      "ultima_fecha": "2026-11-12"
+    },
+    "Spirit Quartz Gaming [Región Pendiente]": {
+      "team_key": "oe:team:3f8b5fec0ab9c72e3b734922cb5b9d2",
+      "nombre": "Spirit Quartz Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.03,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-05-18"
+    },
+    "Sponge Gaming [Región Pendiente]": {
+      "team_key": "oe:team:67cef3de7d7951ae1258008445c11e3",
+      "nombre": "Sponge Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.48,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-08-17"
+    },
+    "Sportia Khore [Región Pendiente]": {
+      "team_key": "oe:team:1a8e68df382d846453238948a6f6f2f",
+      "nombre": "Sportia Khore",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-05-01"
+    },
+    "Stellae Gaming [Región Pendiente]": {
+      "team_key": "oe:team:5c83cdc1ed8710fd35b1f344ad10a79",
+      "nombre": "Stellae Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1516.52,
+      "mapas_365": 45,
+      "ultima_fecha": "2025-08-12"
+    },
+    "StoneHenge Esports Academy [Región Pendiente]": {
+      "team_key": "LIT::stonehenge esports academy",
+      "nombre": "StoneHenge Esports Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.15,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-05-17"
+    },
+    "StoneHenge Esports [Región Pendiente]": {
+      "team_key": "oe:team:fd20ac20b75fae5aa368282baaf03d3",
+      "nombre": "StoneHenge Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1443.04,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-05-23"
+    },
+    "StormMedia Fajnie Mieć Skład [Región Pendiente]": {
+      "team_key": "oe:team:b2834fcfe9befb84ccdf46cb07fd73d",
+      "nombre": "StormMedia Fajnie Mieć Skład",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1551.99,
+      "mapas_365": 71,
+      "ultima_fecha": "2025-10-08"
+    },
+    "Str1ve eSports [Región Pendiente]": {
+      "team_key": "LPLOL::str1ve esports",
+      "nombre": "Str1ve eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1485.1,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-02-11"
+    },
+    "Super Stars [Región Pendiente]": {
+      "team_key": "AL::super stars",
+      "nombre": "Super Stars",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1518.14,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-04-01"
+    },
+    "Supernova [Región Pendiente]": {
+      "team_key": "oe:team:8776b7033f1bc10634e50d90f861c1d",
+      "nombre": "Supernova",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1526.59,
+      "mapas_365": 53,
+      "ultima_fecha": "2026-05-28"
+    },
+    "Sørby eSport [Región Pendiente]": {
+      "team_key": "oe:team:be16c9c6a9dd422375f9d4af71d60b6",
+      "nombre": "Sørby eSport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.93,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-08-05"
+    },
+    "T1 (LCK)": {
+      "team_key": "oe:team:ce499dea30cfce118f4fe85da0227e8",
+      "nombre": "T1",
+      "region": "LCK",
+      "region_validada": true,
+      "elo": 1772.17,
+      "mapas_365": 167,
+      "ultima_fecha": "2026-11-09"
+    },
+    "T1 Esports Academy Rookies [Región Pendiente]": {
+      "team_key": "oe:team:32cd49a197bd08d99b16fe354e1f758",
+      "nombre": "T1 Esports Academy Rookies",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 146,
+      "ultima_fecha": "2026-11-08"
+    },
+    "T1 Esports Academy [Región Pendiente]": {
+      "team_key": "oe:team:731b7a9fd004cdbe2bcb3da795bce47",
+      "nombre": "T1 Esports Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1660.0,
+      "mapas_365": 126,
+      "ultima_fecha": "2026-10-02"
+    },
+    "TIGROTS [Región Pendiente]": {
+      "team_key": "LIT::tigrots",
+      "nombre": "TIGROTS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.89,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-09-06"
+    },
+    "TITANS [Región Pendiente]": {
+      "team_key": "oe:team:597cba9d2d516f01c9fe294a7140127",
+      "nombre": "TITANS",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1476.26,
+      "mapas_365": 23,
+      "ultima_fecha": "2026-09-02"
+    },
+    "TLN Pirates [Región Pendiente]": {
+      "team_key": "oe:team:1ed6b03efea53b635f14a490c45756f",
+      "nombre": "TLN Pirates",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1607.88,
+      "mapas_365": 76,
+      "ultima_fecha": "2026-10-09"
+    },
+    "TQ DURPA KASHLQ [Región Pendiente]": {
+      "team_key": "oe:team:20690923362e7a51634f4d4b561d5c8",
+      "nombre": "TQ DURPA KASHLQ",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1482.58,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-05-20"
+    },
+    "Tan'i eSports CZ [Región Pendiente]": {
+      "team_key": "oe:team:a1f7a79516b418bae38cd4d5b46903e",
+      "nombre": "Tan'i eSports CZ",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1519.81,
+      "mapas_365": 55,
+      "ultima_fecha": "2025-08-24"
+    },
+    "Team Aqua ASD [Región Pendiente]": {
+      "team_key": "oe:team:43b945a8bdfe41d94042d8c3479f3d8",
+      "nombre": "Team Aqua ASD",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.03,
+      "mapas_365": 6,
+      "ultima_fecha": "2026-09-22"
+    },
+    "Team BDS (LEC)": {
+      "team_key": "oe:team:7338408a0fe0217451d2c9a567db999",
+      "nombre": "Team BDS",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1416.36,
+      "mapas_365": 47,
+      "ultima_fecha": "2025-09-06"
+    },
+    "Team BDS Academy [Región Pendiente]": {
+      "team_key": "oe:team:9adc852fe2e027c5e4abd53ae8915ff",
+      "nombre": "Team BDS Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.25,
+      "mapas_365": 42,
+      "ultima_fecha": "2025-09-18"
+    },
+    "Team Blaze 1 [Región Pendiente]": {
+      "team_key": "LRN::team blaze 1",
+      "nombre": "Team Blaze 1",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-06-09"
+    },
+    "Team Evermeet [Región Pendiente]": {
+      "team_key": "oe:team:e0d615e241b3741ff62ddd5be08c722",
+      "nombre": "Team Evermeet",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1442.87,
+      "mapas_365": 18,
+      "ultima_fecha": "2025-06-18"
+    },
+    "Team Flash [Región Pendiente]": {
+      "team_key": "oe:team:9bcc3882a74d7ec2b66f7067ba31bc3",
+      "nombre": "Team Flash",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1521.13,
+      "mapas_365": 36,
+      "ultima_fecha": "2025-06-21"
+    },
+    "Team Gromp (LCP)": {
+      "team_key": "oe:team:33fabdedbe5b473017986a31df1303d",
+      "nombre": "Team Gromp",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1392.99,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-11-10"
+    },
+    "Team Heretics (LEC)": {
+      "team_key": "oe:team:1285e1c04d54de96502f12da4d49458",
+      "nombre": "Team Heretics",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1331.29,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-08-30"
+    },
+    "Team Heretics Academy [Región Pendiente]": {
+      "team_key": "oe:team:2dfc66b98002c5afad2a98dbf86e350",
+      "nombre": "Team Heretics Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1655.74,
+      "mapas_365": 111,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Team High Ground [Región Pendiente]": {
+      "team_key": "oe:team:af8b66545ea6fd0b88d2abcf2fd755b",
+      "nombre": "Team High Ground",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.76,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-09-24"
+    },
+    "Team Insidious [Región Pendiente]": {
+      "team_key": "oe:team:9bd7ce113c5d4ff95b1c75205356a3f",
+      "nombre": "Team Insidious",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1536.74,
+      "mapas_365": 69,
+      "ultima_fecha": "2026-05-14"
+    },
+    "Team Liquid (LCS)": {
+      "team_key": "oe:team:8eb884e168f28402ce685bedebb5250",
+      "nombre": "Team Liquid",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1650.0,
+      "mapas_365": 105,
+      "ultima_fecha": "2026-10-30"
+    },
+    "Team Meliora [Región Pendiente]": {
+      "team_key": "oe:team:6ec5a2c4ca3b81f6c486a6f0e7fc54d",
+      "nombre": "Team Meliora",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1461.93,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-01-31"
+    },
+    "Team Mentality [Región Pendiente]": {
+      "team_key": "oe:team:20ac802b980b4a0e33e933f3a5f9505",
+      "nombre": "Team Mentality",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.49,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-05-02"
+    },
+    "Team Phantasma [Región Pendiente]": {
+      "team_key": "oe:team:75a4d34e4afac036d164b0f1a580486",
+      "nombre": "Team Phantasma",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1544.86,
+      "mapas_365": 92,
+      "ultima_fecha": "2026-11-29"
+    },
+    "Team Phoenix [Región Pendiente]": {
+      "team_key": "oe:team:445fca0316af5c74e06054968209184",
+      "nombre": "Team Phoenix",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1419.26,
+      "mapas_365": 33,
+      "ultima_fecha": "2026-08-26"
+    },
+    "Team Refuse [Región Pendiente]": {
+      "team_key": "oe:team:d932b52fb3a9d5fad174728a969ee14",
+      "nombre": "Team Refuse",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1431.31,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-02-25"
+    },
+    "Team Revolta [Región Pendiente]": {
+      "team_key": "CD::team revolta",
+      "nombre": "Team Revolta",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.45,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-03-17"
+    },
+    "Team Secret Whales (LCP)": {
+      "team_key": "oe:team:740de582f50775c516c77ed7b923fd5",
+      "nombre": "Team Secret Whales",
+      "region": "LCP",
+      "region_validada": true,
+      "elo": 1530.75,
+      "mapas_365": 104,
+      "ultima_fecha": "2026-10-26"
+    },
+    "Team Secret [Región Pendiente]": {
+      "team_key": "oe:team:ee140e8e9d6abd0bfd2b7bc94639d43",
+      "nombre": "Team Secret",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1514.86,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-07-15"
+    },
+    "Team Solid [Región Pendiente]": {
+      "team_key": "oe:team:417b52ed11031f54e82d5b16592957e",
+      "nombre": "Team Solid",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.8,
+      "mapas_365": 32,
+      "ultima_fecha": "2026-08-12"
+    },
+    "Team Solo Chauve [Región Pendiente]": {
+      "team_key": "NL::team solo chauve",
+      "nombre": "Team Solo Chauve",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.45,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-09-25"
+    },
+    "Team Spawn Peek [Región Pendiente]": {
+      "team_key": "oe:team:846f31cf60dd80f084ae055c8ccd00d",
+      "nombre": "Team Spawn Peek",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1478.78,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-05-20"
+    },
+    "Team Tockers [Región Pendiente]": {
+      "team_key": "CD::team tockers",
+      "nombre": "Team Tockers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1506.55,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-03-17"
+    },
+    "Team UNiTY [Región Pendiente]": {
+      "team_key": "oe:team:6e322bda09963acbe90845ce95e76f4",
+      "nombre": "Team UNiTY",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1462.93,
+      "mapas_365": 50,
+      "ultima_fecha": "2025-08-23"
+    },
+    "Team Valiant [Región Pendiente]": {
+      "team_key": "oe:team:71bd93fd1eab2c2f4ba60305ecabce2",
+      "nombre": "Team Valiant",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1573.88,
+      "mapas_365": 42,
+      "ultima_fecha": "2025-06-08"
+    },
+    "Team Vitality (LEC)": {
+      "team_key": "oe:team:e8d8ae992fe72acb7adc7bfcee31dbb",
+      "nombre": "Team Vitality",
+      "region": "LEC",
+      "region_validada": true,
+      "elo": 1553.97,
+      "mapas_365": 91,
+      "ultima_fecha": "2026-10-12"
+    },
+    "Team WE (LPL)": {
+      "team_key": "oe:team:62c1cd9465dc63824593ee5046f5aa8",
+      "nombre": "Team WE",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1601.61,
+      "mapas_365": 160,
+      "ultima_fecha": "2026-10-17"
+    },
+    "TeamOrangeGaming Academy [Región Pendiente]": {
+      "team_key": "oe:team:59c2016972da2ab6cb47c28ef46a7ba",
+      "nombre": "TeamOrangeGaming Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.4,
+      "mapas_365": 5,
+      "ultima_fecha": "2025-07-13"
+    },
+    "TeamOrangeGaming [Región Pendiente]": {
+      "team_key": "oe:team:e6423e34fc74500296fbaa43fac025d",
+      "nombre": "TeamOrangeGaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.96,
+      "mapas_365": 69,
+      "ultima_fecha": "2026-08-11"
+    },
+    "Temper & Friends [Región Pendiente]": {
+      "team_key": "NEXO::temper & friends",
+      "nombre": "Temper & Friends",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1518.4,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-06-26"
+    },
+    "The AstroDucks [Región Pendiente]": {
+      "team_key": "LIT::the astroducks",
+      "nombre": "The AstroDucks",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.18,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-02-07"
+    },
+    "The Bandits [Región Pendiente]": {
+      "team_key": "oe:team:ea67a3acb12836582b459a2f6790e5b",
+      "nombre": "The Bandits",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1524.95,
+      "mapas_365": 80,
+      "ultima_fecha": "2026-09-10"
+    },
+    "The Forbidden Five [Región Pendiente]": {
+      "team_key": "oe:team:ce75fba240a993403195b79b44636c7",
+      "nombre": "The Forbidden Five",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1418.71,
+      "mapas_365": 13,
+      "ultima_fecha": "2025-08-27"
+    },
+    "The New Kings [Región Pendiente]": {
+      "team_key": "oe:team:9a0fcd7399b6c2cdc8726c926996ea2",
+      "nombre": "The New Kings",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1452.16,
+      "mapas_365": 18,
+      "ultima_fecha": "2026-05-12"
+    },
+    "The ParadOx Invaders [Región Pendiente]": {
+      "team_key": "oe:team:efc08f072a9536658366e05509720b3",
+      "nombre": "The ParadOx Invaders",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1438.35,
+      "mapas_365": 49,
+      "ultima_fecha": "2026-11-06"
+    },
+    "The Secret Club [Región Pendiente]": {
+      "team_key": "oe:team:82a01ce538c539d0c25e85a336b70c1",
+      "nombre": "The Secret Club",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1566.6,
+      "mapas_365": 81,
+      "ultima_fecha": "2026-10-04"
+    },
+    "ThunderTalk Gaming (LPL)": {
+      "team_key": "oe:team:df80f468a3f9a722df056fe9104f052",
+      "nombre": "ThunderTalk Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1499.95,
+      "mapas_365": 84,
+      "ultima_fecha": "2026-08-28"
+    },
+    "Tigers eSports [Región Pendiente]": {
+      "team_key": "CD::tigers esports",
+      "nombre": "Tigers eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.83,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-06-18"
+    },
+    "Top Esports (LPL)": {
+      "team_key": "oe:team:fcec508e780bbd1ad493852640f5b36",
+      "nombre": "Top Esports",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1709.08,
+      "mapas_365": 148,
+      "ultima_fecha": "2026-11-04"
+    },
+    "Top Esports Challenger [Región Pendiente]": {
+      "team_key": "oe:team:eaeaad6cbcd022d2b872d4776aae2e6",
+      "nombre": "Top Esports Challenger",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.68,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-27"
+    },
+    "Trupe dos Falange [Región Pendiente]": {
+      "team_key": "CD::trupe dos falange",
+      "nombre": "Trupe dos Falange",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.61,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-05-22"
+    },
+    "Tu Papá Esports [Región Pendiente]": {
+      "team_key": "oe:team:3a39438dc5ffe5faeaf2360b0115079",
+      "nombre": "Tu Papá Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1427.03,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-04-14"
+    },
+    "Tung Tung Bogi [Región Pendiente]": {
+      "team_key": "LPLOL::tung tung bogi",
+      "nombre": "Tung Tung Bogi",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.0,
+      "mapas_365": 10,
+      "ultima_fecha": "2026-08-27"
+    },
+    "UB Alma Mater [Región Pendiente]": {
+      "team_key": "oe:team:6f2c9aa9d310fca2e24df32fe6071b7",
+      "nombre": "UB Alma Mater",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1406.41,
+      "mapas_365": 32,
+      "ultima_fecha": "2026-08-12"
+    },
+    "UCAM Esports [Región Pendiente]": {
+      "team_key": "oe:team:746e6715fc4295c54954be5efc385af",
+      "nombre": "UCAM Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1633.48,
+      "mapas_365": 108,
+      "ultima_fecha": "2026-10-04"
+    },
+    "UEC eSports PlusPlus [Región Pendiente]": {
+      "team_key": "LJL::uec esports plusplus",
+      "nombre": "UEC eSports PlusPlus",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1425.48,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-02-08"
+    },
+    "ULF Esports [Región Pendiente]": {
+      "team_key": "oe:team:257377cff6d20cc978872f83d3da049",
+      "nombre": "ULF Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1500.23,
+      "mapas_365": 83,
+      "ultima_fecha": "2025-10-06"
+    },
+    "UP2UMEDIA Cebulaki [Región Pendiente]": {
+      "team_key": "oe:team:3eff2478d2ad39f5f62334e2695d01c",
+      "nombre": "UP2UMEDIA Cebulaki",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1442.18,
+      "mapas_365": 11,
+      "ultima_fecha": "2026-09-01"
+    },
+    "UTeSports [Región Pendiente]": {
+      "team_key": "LJL::utesports",
+      "nombre": "UTeSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1433.53,
+      "mapas_365": 10,
+      "ultima_fecha": "2026-04-19"
+    },
+    "Ultra Prime (LPL)": {
+      "team_key": "oe:team:8d09428f093dfbf3c488bce350af0b1",
+      "nombre": "Ultra Prime",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1562.71,
+      "mapas_365": 59,
+      "ultima_fecha": "2026-05-15"
+    },
+    "Underworld Esports [Región Pendiente]": {
+      "team_key": "oe:team:8d72ee9185fe0727bf453dd59e38cb2",
+      "nombre": "Underworld Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1488.41,
+      "mapas_365": 13,
+      "ultima_fecha": "2025-02-21"
+    },
+    "Unicorns of Love Sexy Edition [Región Pendiente]": {
+      "team_key": "oe:team:6a060bd74c9041bf0aa89adf9d15d12",
+      "nombre": "Unicorns of Love Sexy Edition",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1586.45,
+      "mapas_365": 119,
+      "ultima_fecha": "2026-10-07"
+    },
+    "Universae Instituto FP [Región Pendiente]": {
+      "team_key": "oe:team:2d02ba0b874367692a25110f0e321f6",
+      "nombre": "Universae Instituto FP",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.45,
+      "mapas_365": 26,
+      "ultima_fecha": "2025-06-16"
+    },
+    "University of Mississippi [Región Pendiente]": {
+      "team_key": "oe:team:391f687ddcec222d212baa6d079c5b6",
+      "nombre": "University of Mississippi",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1467.08,
+      "mapas_365": 18,
+      "ultima_fecha": "2026-08-28"
+    },
+    "Uwinks [Región Pendiente]": {
+      "team_key": "oe:team:342d21aef61df511e384bea62cc7304",
+      "nombre": "Uwinks",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1517.28,
+      "mapas_365": 55,
+      "ultima_fecha": "2026-08-11"
+    },
+    "V3 Esports [Región Pendiente]": {
+      "team_key": "oe:team:af4b23d4634c4e6ecb5659fb1e689e9",
+      "nombre": "V3 Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1386.86,
+      "mapas_365": 36,
+      "ultima_fecha": "2026-04-19"
+    },
+    "VARREL YOUTH [Región Pendiente]": {
+      "team_key": "oe:team:11f71a8417e4fd5046fd34c56e219fa",
+      "nombre": "VARREL YOUTH",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1531.28,
+      "mapas_365": 45,
+      "ultima_fecha": "2026-04-19"
+    },
+    "VENOM Titans [Región Pendiente]": {
+      "team_key": "LIT::venom titans",
+      "nombre": "VENOM Titans",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1473.5,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-08-31"
+    },
+    "VININE [Región Pendiente]": {
+      "team_key": "oe:team:659132057bf3872268ec0676b57862b",
+      "nombre": "VININE",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1490.69,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "Valerion [Región Pendiente]": {
+      "team_key": "oe:team:c026e0d1c134b54238b6fbccecadffc",
+      "nombre": "Valerion",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1615.47,
+      "mapas_365": 40,
+      "ultima_fecha": "2026-11-29"
+    },
+    "Vancouver Impact [Región Pendiente]": {
+      "team_key": "oe:team:0f4b80bdd31dfd1bda297b891e65672",
+      "nombre": "Vancouver Impact",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1440.74,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-09-16"
+    },
+    "Vantex Esports [Región Pendiente]": {
+      "team_key": "oe:team:461a03a938047113d47b401e54c4499",
+      "nombre": "Vantex Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1491.92,
+      "mapas_365": 12,
+      "ultima_fecha": "2026-03-12"
+    },
+    "Vasco E-Sports [Región Pendiente]": {
+      "team_key": "oe:team:3286be18afd5d1c3d89cc9a7024a0cf",
+      "nombre": "Vasco E-Sports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1522.51,
+      "mapas_365": 8,
+      "ultima_fecha": "2026-05-22"
+    },
+    "VeLocitY (Japanese Team) [Región Pendiente]": {
+      "team_key": "LJL::velocity (japanese team)",
+      "nombre": "VeLocitY (Japanese Team)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1442.34,
+      "mapas_365": 8,
+      "ultima_fecha": "2025-02-27"
+    },
+    "VelbeliKaizokudan [Región Pendiente]": {
+      "team_key": "oe:team:1592cdc9ca1a07dfedb1840f22b81c0",
+      "nombre": "VelbeliKaizokudan",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1457.01,
+      "mapas_365": 24,
+      "ultima_fecha": "2026-04-19"
+    },
+    "Veni Vidi Vici [Región Pendiente]": {
+      "team_key": "oe:team:bae5c5b458ee21472c7f6f270990bfe",
+      "nombre": "Veni Vidi Vici",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1499.22,
+      "mapas_365": 23,
+      "ultima_fecha": "2026-09-23"
+    },
+    "Venomcrest Esports [Región Pendiente]": {
+      "team_key": "oe:team:db052729079b7bbe03274df413b2d1b",
+      "nombre": "Venomcrest Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1445.51,
+      "mapas_365": 28,
+      "ultima_fecha": "2025-08-13"
+    },
+    "Venomcrest Serpents [Región Pendiente]": {
+      "team_key": "oe:team:f7dba423d0f9ebdb6c58b97616b9bad",
+      "nombre": "Venomcrest Serpents",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1498.39,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-09-25"
+    },
+    "Venus Gaming [Región Pendiente]": {
+      "team_key": "oe:team:038e73f25fcaf350481353bf5879c38",
+      "nombre": "Venus Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1513.95,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-05-10"
+    },
+    "Verdant [Región Pendiente]": {
+      "team_key": "oe:team:b33646d7b7b14dd6da17a88f6ddb592",
+      "nombre": "Verdant",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1598.46,
+      "mapas_365": 81,
+      "ultima_fecha": "2026-09-23"
+    },
+    "VfB eSports [Región Pendiente]": {
+      "team_key": "oe:team:b23a51e14c53108a0de36eb92df2c5a",
+      "nombre": "VfB eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1419.24,
+      "mapas_365": 40,
+      "ultima_fecha": "2026-09-15"
+    },
+    "Viper Night Raider [Región Pendiente]": {
+      "team_key": "oe:team:5918daeb8d8de07b34a8d46869cd2ca",
+      "nombre": "Viper Night Raider",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1490.55,
+      "mapas_365": 4,
+      "ultima_fecha": "2026-05-27"
+    },
+    "Vitality Rising Bees [Región Pendiente]": {
+      "team_key": "oe:team:6606d319df3ef6a3871af152550b35d",
+      "nombre": "Vitality Rising Bees",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.8,
+      "mapas_365": 1,
+      "ultima_fecha": "2026-01-29"
+    },
+    "Vitality.Bee [Región Pendiente]": {
+      "team_key": "oe:team:ccd089bf173a5fff1063eb0576201a7",
+      "nombre": "Vitality.Bee",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1502.47,
+      "mapas_365": 70,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Vivo Keyd Stars (CBLOL)": {
+      "team_key": "oe:team:b9e44c69c1a70fb35df9be96f9eafea",
+      "nombre": "Vivo Keyd Stars",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1395.44,
+      "mapas_365": 89,
+      "ultima_fecha": "2026-09-19"
+    },
+    "Vivo Keyd Stars Academy [Región Pendiente]": {
+      "team_key": "oe:team:bf6f1cbd7a25bd88bbfdaf1c20366c1",
+      "nombre": "Vivo Keyd Stars Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1527.76,
+      "mapas_365": 48,
+      "ultima_fecha": "2026-09-25"
+    },
+    "Void Requiem [Región Pendiente]": {
+      "team_key": "PRMP::void requiem",
+      "nombre": "Void Requiem",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1494.19,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "Void Walkers [Región Pendiente]": {
+      "team_key": "oe:team:0fbbc90955da436ea7938d377453676",
+      "nombre": "Void Walkers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1471.27,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-11-20"
+    },
+    "Volda E-Sport [Región Pendiente]": {
+      "team_key": "oe:team:ba0f214af4e558c8b63492ef38b6b0f",
+      "nombre": "Volda E-Sport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.02,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-08-26"
+    },
+    "Volticons [Región Pendiente]": {
+      "team_key": "oe:team:67d7a8e8cc3a0d4ec738f98be54e3a7",
+      "nombre": "Volticons",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1537.93,
+      "mapas_365": 55,
+      "ultima_fecha": "2026-08-03"
+    },
+    "Vortex (Japanese Team) [Región Pendiente]": {
+      "team_key": "LJL::vortex (japanese team)",
+      "nombre": "Vortex (Japanese Team)",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1472.0,
+      "mapas_365": 16,
+      "ultima_fecha": "2025-06-05"
+    },
+    "Vortex Reborn [Región Pendiente]": {
+      "team_key": "HLL::vortex reborn",
+      "nombre": "Vortex Reborn",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1492.03,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-11-06"
+    },
+    "WAP Esports [Región Pendiente]": {
+      "team_key": "oe:team:65140c73015d004b0456fb43ba373a4",
+      "nombre": "WAP Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1477.99,
+      "mapas_365": 31,
+      "ultima_fecha": "2025-08-03"
+    },
+    "WLGaming Esports [Región Pendiente]": {
+      "team_key": "oe:team:b19ab22267512e77945cd498106dcf1",
+      "nombre": "WLGaming Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1574.67,
+      "mapas_365": 87,
+      "ultima_fecha": "2026-11-28"
+    },
+    "Washed Gaming [Región Pendiente]": {
+      "team_key": "EBL::washed gaming",
+      "nombre": "Washed Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1479.64,
+      "mapas_365": 2,
+      "ultima_fecha": "2026-05-13"
+    },
+    "Way Gaming Esports [Región Pendiente]": {
+      "team_key": "LPLOL::way gaming esports",
+      "nombre": "Way Gaming Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1470.79,
+      "mapas_365": 5,
+      "ultima_fecha": "2026-08-19"
+    },
+    "We Can Win [Región Pendiente]": {
+      "team_key": "LJL::we can win",
+      "nombre": "We Can Win",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.21,
+      "mapas_365": 10,
+      "ultima_fecha": "2025-03-01"
+    },
+    "Weibo Gaming (LPL)": {
+      "team_key": "oe:team:606c6ac695907af3823ee6405c58ff1",
+      "nombre": "Weibo Gaming",
+      "region": "LPL",
+      "region_validada": true,
+      "elo": 1602.99,
+      "mapas_365": 146,
+      "ultima_fecha": "2026-08-19"
+    },
+    "Weibo Gaming Youth Team [Región Pendiente]": {
+      "team_key": "oe:team:557e2d6abd8a8896014e4351756c305",
+      "nombre": "Weibo Gaming Youth Team",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1507.45,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-25"
+    },
+    "West Point Esports [Región Pendiente]": {
+      "team_key": "oe:team:0092987a7da75e9fd0cbf8110d10b76",
+      "nombre": "West Point Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1533.9,
+      "mapas_365": 76,
+      "ultima_fecha": "2025-08-19"
+    },
+    "White Dragons [Región Pendiente]": {
+      "team_key": "oe:team:6468029fb605bd6fdf1cf866e890739",
+      "nombre": "White Dragons",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1559.37,
+      "mapas_365": 15,
+      "ultima_fecha": "2026-09-29"
+    },
+    "Winthrop University [Región Pendiente]": {
+      "team_key": "oe:team:333ba9fefa87eda14bd32c5420d7002",
+      "nombre": "Winthrop University",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1524.93,
+      "mapas_365": 67,
+      "ultima_fecha": "2026-09-11"
+    },
+    "Witchcraft [Región Pendiente]": {
+      "team_key": "oe:team:b3d0c1165f50354bd46c863cf9b0f04",
+      "nombre": "Witchcraft",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1520.07,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-03-14"
+    },
+    "XV eSports [Región Pendiente]": {
+      "team_key": "oe:team:65c534614cdd76c73cbc50c610694f6",
+      "nombre": "XV eSports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.35,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-02-05"
+    },
+    "Xibalbá Esports [Región Pendiente]": {
+      "team_key": "oe:team:1b3d369ddd1fc986db6f3bde56d5131",
+      "nombre": "Xibalbá Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1466.15,
+      "mapas_365": 3,
+      "ultima_fecha": "2025-07-28"
+    },
+    "Xu Ji Basalt [Región Pendiente]": {
+      "team_key": "oe:team:f9f9d0a507079bd7008e21ea58533b9",
+      "nombre": "Xu Ji Basalt",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1474.61,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-04-27"
+    },
+    "Yang Yang Gaming [Región Pendiente]": {
+      "team_key": "oe:team:4c8ce94c32c391c558644af9a3cd884",
+      "nombre": "Yang Yang Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1480.95,
+      "mapas_365": 40,
+      "ultima_fecha": "2026-04-19"
+    },
+    "Yumeea [Región Pendiente]": {
+      "team_key": "oe:team:6add5ac306c225698bd2f8b170dcf36",
+      "nombre": "Yumeea",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.53,
+      "mapas_365": 1,
+      "ultima_fecha": "2026-01-29"
+    },
+    "ZEN Esports [Región Pendiente]": {
+      "team_key": "oe:team:bd46d8b1a045d8e632938b985b89dd2",
+      "nombre": "ZEN Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1449.27,
+      "mapas_365": 14,
+      "ultima_fecha": "2026-07-14"
+    },
+    "ZETA [Región Pendiente]": {
+      "team_key": "oe:team:50c26816bdd3bb2a02def8e11a5cd5a",
+      "nombre": "ZETA",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1437.24,
+      "mapas_365": 26,
+      "ultima_fecha": "2025-07-31"
+    },
+    "ZGDX Gaming [Región Pendiente]": {
+      "team_key": "CD::zgdx gaming",
+      "nombre": "ZGDX Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1483.2,
+      "mapas_365": 6,
+      "ultima_fecha": "2025-06-19"
+    },
+    "ZSK [Región Pendiente]": {
+      "team_key": "oe:team:710f048a00870aa58f0dc564fc2ba10",
+      "nombre": "ZSK",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1496.36,
+      "mapas_365": 7,
+      "ultima_fecha": "2026-09-25"
+    },
+    "ZSM [Región Pendiente]": {
+      "team_key": "DCup::zsm",
+      "nombre": "ZSM",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1461.34,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-12-18"
+    },
+    "ZYB Esport [Región Pendiente]": {
+      "team_key": "oe:team:0845e5e1dfba7d3865e8692152c1b52",
+      "nombre": "ZYB Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1459.01,
+      "mapas_365": 35,
+      "ultima_fecha": "2026-09-10"
+    },
+    "Zena Esports [Región Pendiente]": {
+      "team_key": "oe:team:01d50b1de5bdc717131b31c64378a5b",
+      "nombre": "Zena Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1515.28,
+      "mapas_365": 51,
+      "ultima_fecha": "2026-09-10"
+    },
+    "ZennIT [Región Pendiente]": {
+      "team_key": "oe:team:79fc65ce199f2e4fe97e277bdef6695",
+      "nombre": "ZennIT",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1458.71,
+      "mapas_365": 65,
+      "ultima_fecha": "2026-09-03"
+    },
+    "Zenshi Gaming [Región Pendiente]": {
+      "team_key": "oe:team:a1964e03a2f3d36aecdeccc14a2c89a",
+      "nombre": "Zenshi Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1487.26,
+      "mapas_365": 4,
+      "ultima_fecha": "2025-09-17"
+    },
+    "Zephyr Esport [Región Pendiente]": {
+      "team_key": "oe:team:2c6e7ebd2b826d217cd4987841bd899",
+      "nombre": "Zephyr Esport",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1424.48,
+      "mapas_365": 24,
+      "ultima_fecha": "2026-08-15"
+    },
+    "Zer0 Trein0 [Región Pendiente]": {
+      "team_key": "CD::zer0 trein0",
+      "nombre": "Zer0 Trein0",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1468.04,
+      "mapas_365": 6,
+      "ultima_fecha": "2025-09-18"
+    },
+    "Zerance [Región Pendiente]": {
+      "team_key": "oe:team:302fced4d92a9b83cb5784fd6f3b548",
+      "nombre": "Zerance",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1450.68,
+      "mapas_365": 46,
+      "ultima_fecha": "2025-08-31"
+    },
+    "Zero Tenacity [Región Pendiente]": {
+      "team_key": "oe:team:125fc4d6b0dc1b21596f4f06a207d62",
+      "nombre": "Zero Tenacity",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1590.29,
+      "mapas_365": 101,
+      "ultima_fecha": "2025-10-08"
+    },
+    "ZeroZone Gaming [Región Pendiente]": {
+      "team_key": "oe:team:ec830d79559b38ffe2dcda535fd2bac",
+      "nombre": "ZeroZone Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1459.88,
+      "mapas_365": 25,
+      "ultima_fecha": "2026-08-20"
+    },
+    "Zerolag Esports [Región Pendiente]": {
+      "team_key": "oe:team:6a68fff9fc521e2fbcab2fc19978d24",
+      "nombre": "Zerolag Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1429.27,
+      "mapas_365": 22,
+      "ultima_fecha": "2026-11-21"
+    },
+    "Zeu5 Esports (LCS)": {
+      "team_key": "oe:team:10b956b9c5ac7a1d0bf3ded8a12a78a",
+      "nombre": "Zeu5 Esports",
+      "region": "LCS",
+      "region_validada": true,
+      "elo": 1537.77,
+      "mapas_365": 57,
+      "ultima_fecha": "2026-10-05"
+    },
+    "aNc Legends [Región Pendiente]": {
+      "team_key": "oe:team:bdf46a1aa900f8a91ed9412def4d2f5",
+      "nombre": "aNc Legends",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1437.35,
+      "mapas_365": 28,
+      "ultima_fecha": "2025-09-23"
+    },
+    "devils.one inStreamly [Región Pendiente]": {
+      "team_key": "oe:team:92e22c0b203c93b7d25c3a07b68575c",
+      "nombre": "devils.one inStreamly",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1489.0,
+      "mapas_365": 41,
+      "ultima_fecha": "2026-09-09"
+    },
+    "e-Champ Gaming [Región Pendiente]": {
+      "team_key": "oe:team:b75eada98b0b044c59e748c5a2e59be",
+      "nombre": "e-Champ Gaming",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.1,
+      "mapas_365": 12,
+      "ultima_fecha": "2025-08-26"
+    },
+    "eQuizers [Región Pendiente]": {
+      "team_key": "oe:team:94223abdc94b7506183935d070fa35d",
+      "nombre": "eQuizers",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1533.01,
+      "mapas_365": 14,
+      "ultima_fecha": "2025-04-21"
+    },
+    "eSports Cologne e.V. [Región Pendiente]": {
+      "team_key": "oe:team:1ed1de7cdce5070e3a31b5db92b6035",
+      "nombre": "eSports Cologne e.V.",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-04"
+    },
+    "eSuba [Región Pendiente]": {
+      "team_key": "oe:team:3faefd9245a4ef6ba347fbcf2a51515",
+      "nombre": "eSuba",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1538.8,
+      "mapas_365": 91,
+      "ultima_fecha": "2026-09-30"
+    },
+    "emBRAZA! Esports [Región Pendiente]": {
+      "team_key": "oe:team:9f5c2c8be0ddf6080f5ffc5892c8f9b",
+      "nombre": "emBRAZA! Esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1505.73,
+      "mapas_365": 3,
+      "ultima_fecha": "2026-05-22"
+    },
+    "htp eSport Akademie Hannover [Región Pendiente]": {
+      "team_key": "oe:team:d1b84f96311ecca3c800369ce1e59e4",
+      "nombre": "htp eSport Akademie Hannover",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1500.57,
+      "mapas_365": 2,
+      "ultima_fecha": "2025-05-09"
+    },
+    "inf [Región Pendiente]": {
+      "team_key": "oe:team:7e3dd5ff49e1a44784d225d2de40260",
+      "nombre": "inf",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1560.84,
+      "mapas_365": 28,
+      "ultima_fecha": "2025-06-04"
+    },
+    "mCon esports [Región Pendiente]": {
+      "team_key": "oe:team:ee662fa8580ced6fb87aa4ca5b1fe7b",
+      "nombre": "mCon esports",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1459.98,
+      "mapas_365": 86,
+      "ultima_fecha": "2026-09-22"
+    },
+    "paiN Gaming (CBLOL)": {
+      "team_key": "oe:team:61450737f7b683db4da7b3e0bf0dced",
+      "nombre": "paiN Gaming",
+      "region": "CBLOL",
+      "region_validada": true,
+      "elo": 1374.28,
+      "mapas_365": 61,
+      "ultima_fecha": "2026-09-20"
+    },
+    "paiN Gaming Academy [Región Pendiente]": {
+      "team_key": "oe:team:3cb9dbe9618f5c61765f4ff189e79a9",
+      "nombre": "paiN Gaming Academy",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1503.66,
+      "mapas_365": 41,
+      "ultima_fecha": "2026-08-25"
+    },
+    "regnum4games [Región Pendiente]": {
+      "team_key": "oe:team:423471551f6ba1b127ed1c884aaa67a",
+      "nombre": "regnum4games",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.45,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-04-11"
+    },
+    "wangting [Región Pendiente]": {
+      "team_key": "oe:team:ff6d6552ee3ce383d533d88a5901d23",
+      "nombre": "wangting",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1497.82,
+      "mapas_365": 16,
+      "ultima_fecha": "2026-05-27"
+    },
+    "ΣΤΕΝΑΧΩΡΕΜΕΝΟΙ [Región Pendiente]": {
+      "team_key": "HLL::στεναχωρεμενοι",
+      "nombre": "ΣΤΕΝΑΧΩΡΕΜΕΝΟΙ",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2025-02-24"
+    },
+    "小爬虫 [Región Pendiente]": {
+      "team_key": "oe:team:ec3e0c6178fe71ab788a139d7016f32",
+      "nombre": "小爬虫",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1493.45,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-08-25"
+    },
+    "我超威 [Región Pendiente]": {
+      "team_key": "oe:team:9d5075ad5cb87bfd7bd0c88d5e6c59f",
+      "nombre": "我超威",
+      "region": "LEC",
+      "region_validada": false,
+      "elo": 1486.15,
+      "mapas_365": 1,
+      "ultima_fecha": "2026-08-26"
+    }
+  }
+}

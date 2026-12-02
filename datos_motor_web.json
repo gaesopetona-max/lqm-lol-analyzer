@@ -1,13 +1,20 @@
 {
-  "version": "LQM — LOL MATCH ANALYZER v1.1 (Motor v1.0.2)",
+  "version": "LQM — LOL MATCH ANALYZER v1.1 (Motor v1.0.2 + shrink/Kelly)",
   "fecha_actualizacion": "2026-11-29",
   "parametros": {
-    "a": 1.2627244646574893,
+    "a": 1.1,
     "b": 0.1370560956968819,
     "bono_azul": 22.3351344489499,
     "umbral_ev": 0.05,
     "umbral_prob": 0.45,
-    "umbral_mapas": 6
+    "umbral_mapas": 6,
+    "shrink_bo": {
+      "1": 0.75,
+      "3": 0.85,
+      "5": 0.92
+    },
+    "kelly_fraccion": 0.16666666666666666,
+    "kelly_cap": 0.02
   },
   "equipos": {
     "100 Thieves (LTA)": {
@@ -668,13 +675,13 @@
       "ultima_fecha": "2026-10-06"
     },
     "CAG OSAKA [Región Pendiente]": {
-      "team_key": "oe:team:11188f0fb9bb7092948eb3bafc6fb70",
+      "team_key": "LJL::cag osaka",
       "nombre": "CAG OSAKA",
       "region": "LEC",
       "region_validada": false,
-      "elo": 1463.54,
-      "mapas_365": 22,
-      "ultima_fecha": "2026-04-19"
+      "elo": 1486.0,
+      "mapas_365": 0,
+      "ultima_fecha": "2026-01-31"
     },
     "CCG Esports [Región Pendiente]": {
       "team_key": "oe:team:048e91c09583c84485494a087471c3f",

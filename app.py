@@ -42,11 +42,22 @@ LN10 = np.log(10)
 
 # Mismos parámetros que el cuaderno (vienen en datos_motor_web.json)
 SHRINK_BO = {int(k): float(v) for k, v in params.get("shrink_bo", {}).items()}
-KELLY_FRACCION = float(params.get("kelly_fraccion", 1 / 6))
-KELLY_CAP = float(params.get("kelly_cap", 0.02))
-# Mayor diferencia modelo-mercado observada en el backtest (77 series: 24.9 pts).
-# Por encima de esto no hay datos que respalden la señal.
+# Diferencia modelo-mercado a partir de la cual se muestra el aviso REVISAR.
+# En las 77 series iniciales el máximo fue 24.9 pts; en las 207 nuevas hubo
+# 11 casos por encima de 25 pts (muestra demasiado pequeña para concluir).
 DIF_MAX_MERCADO = 0.25
+
+# Resultados de la prueba con series NUEVAS (no usadas para ajustar el modelo).
+# 207 series de LEC, LPL, LCS, LCK, CBLOL y otras; cuotas de Pinnacle.
+# Actualizar a mano cuando se agreguen series.
+PRUEBA = {
+    "n": 207,
+    "acierto_modelo": 64.7,    # IC95 58.0 - 70.9
+    "acierto_apertura": 68.6,  # IC95 62.0 - 74.5
+    "acierto_cierre": 71.5,    # IC95 65.0 - 77.2
+    "brier_modelo": 0.2232, "brier_apertura": 0.2154, "brier_cierre": 0.2014,
+    "apuestas_sim": 77, "aciertos_sim": 43.0, "roi_sim": -3.8,
+}
 
 
 def sig(x):
@@ -75,16 +86,6 @@ def probabilidades_sin_vig(c1, c2):
     s = q1 + q2
     return q1 / s, q2 / s
 
-def kelly_fraccionado(p, cuota, fraccion=KELLY_FRACCION, cap=KELLY_CAP):
-    if cuota <= 1 or p <= 0 or p >= 1:
-        return 0.0
-    b = cuota - 1.0
-    k = (p * b - (1 - p)) / b
-    if k <= 0:
-        return 0.0
-    return float(min(k * fraccion, cap))
-
-
 # --- ESTADO INICIAL E INVERSIÓN DE EQUIPOS ---
 def _default(nombre, alterno):
     if nombre in lista_equipos:
@@ -109,24 +110,39 @@ def invertir_equipos():
 st.title("🎮 LQM — LoL Match Analyzer")
 st.caption(f"{datos['version']} · Base actualizada al {datos['fecha_actualizacion']}")
 
-# --- GUÍA DE TRANSPARENCIA ---
-with st.expander("ℹ️ Guía de Transparencia: ¿Qué sabemos y qué NO sabemos de este modelo? (Leer antes de usar)", expanded=False):
-    c_pro, c_con = st.columns(2)
-    with c_pro:
-        st.markdown("""
-        **✅ Lo que muestran los datos (77 series de prueba)**
-        * **Acierto en series:** 71.4%.
-        * **Calibración (Brier):** 0.205, similar al de las cuotas del mercado (apertura 0.213, cierre 0.208).
-        * **Apuestas simuladas con filtros:** 21 apuestas, 15 aciertos, ROI +21.0%. Es una muestra muy pequeña: no prueba nada.
-        """)
-    with c_con:
-        st.markdown("""
-        **⚠️ Lo que NO sabemos**
-        * **No hay evidencia de que le gane al mercado:** la diferencia con las cuotas es menor que el margen de error de una muestra tan pequeña.
-        * **Sin noticias en vivo:** no detecta suplentes de última hora ni enfermedades.
-        * **Ligas menores:** no están calibradas y no aparecen en los menús.
-        * **Estado:** beta abierta experimental; no es asesoría financiera.
-        """)
+# --- RESULTADOS DE LA PRUEBA (visibles siempre) ---
+st.subheader(f"📊 ¿Qué tan bien ha funcionado? ({PRUEBA['n']} series nuevas)")
+k1, k2, k3, k4 = st.columns(4)
+k1.metric("Moneda al aire", "50%")
+k2.metric("Este modelo", f"{PRUEBA['acierto_modelo']:.1f}%", f"{PRUEBA['acierto_modelo'] - 50:+.1f} pts vs moneda", delta_color="off")
+k3.metric("Cuotas de apertura", f"{PRUEBA['acierto_apertura']:.1f}%")
+k4.metric("Cuotas de cierre", f"{PRUEBA['acierto_cierre']:.1f}%")
+st.markdown(
+    "**El modelo acierta más que una moneda al aire, pero no le gana a las casas de apuestas.** "
+    "Hasta ahora no se ha demostrado que supere a las cuotas: en la prueba fue peor que las de cierre "
+    "y no mejor que las de apertura."
+)
+
+with st.expander("Ver detalles y límites de la prueba", expanded=False):
+    st.markdown(f"""
+    **Aciertos (equipo favorito = más probable)**
+    * Modelo: {PRUEBA['acierto_modelo']:.1f}% (margen de error aprox. 58.0–70.9%). Supera claramente al 50% de una moneda.
+    * Cuotas de apertura: {PRUEBA['acierto_apertura']:.1f}% · Cuotas de cierre: {PRUEBA['acierto_cierre']:.1f}%.
+
+    **Calidad de las probabilidades (Brier, menor es mejor; la moneda da 0.250)**
+    * Modelo {PRUEBA['brier_modelo']:.4f} · Apertura {PRUEBA['brier_apertura']:.4f} · Cierre {PRUEBA['brier_cierre']:.4f}.
+    * Frente al cierre, el modelo es peor de forma estadísticamente clara. Frente a la apertura, es algo peor, pero la diferencia no es concluyente.
+
+    **Apuestas simuladas con los filtros de la herramienta (cuotas de apertura)**
+    * {PRUEBA['apuestas_sim']} apuestas, {PRUEBA['aciertos_sim']:.0f}% de aciertos, ROI {PRUEBA['roi_sim']:+.1f}% (rango posible: de −31% a +25%). No hay evidencia de que sea rentable: el resultado no se distingue del azar.
+    * Una prueba anterior con 77 series había dado 71.4% de aciertos y ROI +21%, pero no se repitió con series nuevas.
+
+    **Límites**
+    * Son {PRUEBA['n']} series: es una muestra pequeña y los márgenes de error son amplios.
+    * Solo ligas principales (LEC, LPL, LCS, LCK y similares). Cuotas de Pinnacle.
+    * No ve noticias en vivo: suplentes, enfermedades ni cambios de última hora.
+    * Beta abierta experimental; no es asesoría financiera.
+    """)
 
 st.markdown("---")
 
@@ -175,7 +191,6 @@ else:
     mejor_ev = max(ev_1, ev_2)
     equipo_sel = d1["nombre"] if ev_1 >= ev_2 else d2["nombre"]
     prob_sel = p_ser_1 if ev_1 >= ev_2 else p_ser_2
-    cuota_sel = cuota_1 if ev_1 >= ev_2 else cuota_2
     cuota_justa = 1.0 / prob_sel
 
     pm1, pm2 = probabilidades_sin_vig(cuota_1, cuota_2)
@@ -197,20 +212,19 @@ else:
     elif dif_mkt > DIF_MAX_MERCADO:
         color_bg, borde, titulo_sem, desc_sem = (
             "#2b1f3d", "#9b59b6",
-            f"🟣 REVISAR — DIFERENCIA CON EL MERCADO FUERA DE LO MEDIDO ({equipo_sel})",
+            f"🟣 REVISAR — DIFERENCIA MUY GRANDE CON EL MERCADO ({equipo_sel})",
             f"El modelo da <b>{prob_sel * 100:.1f}%</b> y el mercado <b>{p_mkt_sel * 100:.1f}%</b> "
-            f"(diferencia {dif_mkt * 100:+.1f} pts). En las series de prueba la mayor diferencia fue de 24.9 pts, "
-            "así que no hay datos que respalden una señal tan grande: puede que el mercado sepa algo "
-            "(plantel, forma, suplentes) que este modelo no ve. No se sugiere apostar."
+            f"(diferencia {dif_mkt * 100:+.1f} pts). En la prueba hubo solo 11 casos así: el modelo acertó 6, "
+            "pero con tan pocos casos no se puede concluir nada. Puede que el mercado sepa algo "
+            "(plantel, forma, suplentes) que este modelo no ve. Revisa las noticias antes de decidir."
         )
     elif mejor_ev >= params["umbral_ev"] and prob_sel >= params["umbral_prob"]:
-        stake = kelly_fraccionado(prob_sel, cuota_sel) * 100
         color_bg, borde, titulo_sem, desc_sem = (
             "#143d22", "#2ecc71",
-            f"🟢 SEÑAL VERDE — VALOR DETECTADO EN {equipo_sel.upper()}",
-            f"Valor Esperado (EV) <b>+{mejor_ev * 100:.1f}%</b> · Cuota justa estimada <b>{cuota_justa:.2f}</b>. "
-            f"Stake sugerido (Kelly 1/{round(1 / KELLY_FRACCION)}, tope {KELLY_CAP * 100:.0f}%): <b>{stake:.2f}% de la banca</b>. "
-            "Válido únicamente si es cuota de apertura."
+            f"🟢 EL MODELO VE VALOR EN {equipo_sel.upper()} (sin ventaja demostrada)",
+            f"Valor Esperado (EV) según el modelo: <b>+{mejor_ev * 100:.1f}%</b> · Cuota justa estimada <b>{cuota_justa:.2f}</b>. "
+            "En las pruebas, este tipo de señales no han demostrado ganar dinero. "
+            "No es una recomendación de apostar; si decides hacerlo, arriesga solo lo que puedas perder."
         )
     elif mejor_ev > 0:
         color_bg, borde, titulo_sem, desc_sem = (
@@ -238,4 +252,4 @@ else:
     )
 
 st.markdown("---")
-st.caption("⚠️ Aviso Legal y Estadístico: Herramienta educativa en Beta Abierta. Los modelos estadísticos no garantizan resultados futuros y no hay evidencia de que superen a las cuotas del mercado. Si decides apostar, hazlo bajo tu propio riesgo.")
+st.caption("⚠️ Aviso Legal y Estadístico: Herramienta educativa en Beta Abierta. Los modelos estadísticos no garantizan resultados futuros y hasta ahora no se ha demostrado que superen a las cuotas de las casas de apuestas. Si decides apostar, hazlo bajo tu propio riesgo.")
